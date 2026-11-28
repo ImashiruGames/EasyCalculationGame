@@ -2,101 +2,10 @@
   "version": 1,
   "story": {
     "id": "story-dex-tsubutako",
-    "name": "ツブタコのトントン十分",
+    "name": "足がいそがしい",
     "pages": [
       {
-        "text": "じめんに\n十分のしるしがあった",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "tsubutako",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "ツブタコは\nタコタイムで\n足をトントン",
-        "speaker": {
-          "kind": "right"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "tsubutako",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          }
-        ],
-        "soundEffectId": "hyoshigi-1"
-      },
-      {
-        "text": "イマシルは\nトントンの数を\n声に出した",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "tsubutako",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "足しるしメモ",
+        "text": "ツブタコは10分ごとに\n足で地めんを、トントン。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,86 +14,11 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "tsubutako",
-            "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.88,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "足しるしメモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "十分を足で",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "トントンする",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "text": "しるしが十こで\nツブタコはにっこり",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
@@ -193,14 +27,358 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 1,
+            "scale": 1.12,
             "flipX": false,
-            "motion": "bounce",
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "wadaiko-kakatsu"
+      },
+      {
+        "text": "たくさん足があるけど、\n音を出すのは一本だけ？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tsubutako",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
             "effect": "none"
           }
         ]
+      },
+      {
+        "text": "たこ。\n（ほかの足もいそがしい）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "tsubutako"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tsubutako",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "一本は貝をみがいて、\n一本は頭をかいている。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tsubutako",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-move"
+      },
+      {
+        "text": "なるほど。みんな\nおしごとがちがうんだね。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tsubutako",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "そこへ、こそばい風が\n頭の上を、ふうっ。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tsubutako",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "たこっ！\n（かゆい、かゆい！）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "tsubutako"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tsubutako",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "トントンの足まで\n頭をかきに行ってしまった。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tsubutako",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-move"
+      },
+      {
+        "text": "あれ？ 10分の音は？\n時計はもう、すすんだよ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tsubutako",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "stunned"
+      },
+      {
+        "text": "たこ……。\n（足のやくわり、かわります）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "tsubutako"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tsubutako",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "頭の貝をそっと下におき、\n空いた足で、トントン。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tsubutako",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "wadaiko-kakatsu"
+      },
+      {
+        "text": "そうそう。一つずつ。\n足は多くても、頭は一つ！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tsubutako",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-2"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789969801226
   }
 }

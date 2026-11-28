@@ -2,101 +2,10 @@
   "version": 1,
   "story": {
     "id": "story-dex-ishikoro",
-    "name": "イシコロの小石のふり",
+    "name": "石のふり中です",
     "pages": [
       {
-        "text": "小石だと思ったら\nころっとうごいた",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "ishikoro",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "イシコロは\nいしころで\nごつんとあいさつ",
-        "speaker": {
-          "kind": "right"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "ishikoro",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          }
-        ],
-        "soundEffectId": "puyon"
-      },
-      {
-        "text": "イマシルは\n「いたた、でもかわいい」って\nにこにこ",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "ishikoro",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "小石メモ",
+        "text": "小石にまぎれて、じっとする。\nこれがイシコロの休み方。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,9 +14,9 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -116,91 +25,360 @@
             "kind": "actor",
             "actorId": "ishikoro",
             "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.88,
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
             "flipX": false,
             "motion": "none",
             "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "小石メモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "小石のふり",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "ころっとする",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
           }
         ]
       },
       {
-        "text": "イシコロは\nまた石の中にまぎれた",
+        "text": "あれ？\nこの石、オレンジのはながある。",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 96,
             "y": 430,
-            "scale": 1,
+            "scale": 0.82,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
             "kind": "actor",
             "actorId": "ishikoro",
             "side": "right",
-            "x": 286,
+            "x": 280,
             "y": 430,
-            "scale": 1,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "……。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "ishikoro"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ishikoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "こっちには小さな手も。\nかわいい石だなあ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ishikoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "うれしくて、手がぴくっ。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ishikoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "今、うごいた？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ishikoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "イシッ！\n（うごいてません！）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "ishikoro"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ishikoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
             "flipX": false,
             "motion": "bounce",
             "effect": "none"
           }
         ]
+      },
+      {
+        "text": "今、おへんじしたよね？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ishikoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "stunned"
+      },
+      {
+        "text": "イシ……。\n（石のふり中なので、\n話しかけないでください）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "ishikoro"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ishikoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ごめんね。じゃあ、またね。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ishikoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "イシッ♪\n（またね！）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "ishikoro"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ishikoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-move"
+      },
+      {
+        "text": "石のふりより、\nあいさつのほうが上手だね。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ishikoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-1"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789954505670
   }
 }

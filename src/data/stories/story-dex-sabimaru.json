@@ -2,101 +2,10 @@
   "version": 1,
   "story": {
     "id": "story-dex-sabimaru",
-    "name": "サビマルの夕方石色",
+    "name": "夕日のわすれもの",
     "pages": [
       {
-        "text": "夕方の谷で\n古い石色の子がいた",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "sabimaru",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "サビマルは\nさびタックルで\nそっところん",
-        "speaker": {
-          "kind": "right"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "sabimaru",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "sway",
-            "effect": "none"
-          }
-        ],
-        "soundEffectId": "puyon"
-      },
-      {
-        "text": "イマシルは\n「石と同じ色だ」って\n目をこらした",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "sabimaru",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "夕方メモ",
+        "text": "夕方の谷に、サビマル。\n古い石の色に、そっくりだ。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,9 +14,9 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -116,91 +25,361 @@
             "kind": "actor",
             "actorId": "sabimaru",
             "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.88,
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
             "flipX": false,
             "motion": "none",
             "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "夕方メモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "古い石色",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "谷にとけこむ",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
           }
         ]
       },
       {
-        "text": "夕日が当たると\nサビマルは赤く見えた",
+        "text": "そろそろ帰ろう。\n……あれ、どこにいるの？",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 96,
             "y": 430,
-            "scale": 1,
+            "scale": 0.82,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
             "kind": "actor",
             "actorId": "sabimaru",
             "side": "right",
-            "x": 286,
+            "x": 280,
             "y": 430,
-            "scale": 1,
+            "scale": 1.08,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           }
         ]
+      },
+      {
+        "text": "サビ。\n（目の前です）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "sabimaru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sabimaru",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "赤茶のもようが、\n夕日の岩にとけこんでいる。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sabimaru",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "頭の丸いわだけ、見つけた！\n目じるしをつけようか。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sabimaru",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "イマシルは頭のわに、\n白いリボンをむすんだ。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sabimaru",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "サビ♪\n（おしゃれだね）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "sabimaru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sabimaru",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "サビマルが谷を歩くと、\n白いリボンだけ、てくてく。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sabimaru",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": -35,
+              "startY": 0,
+              "speed": 50
+            }
+          }
+        ]
+      },
+      {
+        "text": "リボンがおさんぽしてる……。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sabimaru",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "家についたら、リボンを外す。\nサビマルも、ほっとひと休み。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sabimaru",
+            "side": "right",
+            "x": 280,
+            "y": 460,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-sit"
+      },
+      {
+        "text": "あれ？ リボンのとなりに\nいつの間に石をおいたっけ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sabimaru",
+            "side": "right",
+            "x": 280,
+            "y": 460,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "サビ！\n（さっきまで、いっしょ！）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "sabimaru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sabimaru",
+            "side": "right",
+            "x": 280,
+            "y": 460,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-1"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789954505680
   }
 }

@@ -1,0 +1,381 @@
+{
+  "version": 1,
+  "story": {
+    "id": "story-dex-ehonou",
+    "name": "王さまの一言",
+    "pages": [
+      {
+        "text": "大きな本の、えほん王。\n知っているお話は数えきれない。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ehonou",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "みんなに、ひとこと\nあいさつをおねがいします！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ehonou",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "よかろう。\nよい一言を、さがしてみよう。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "ehonou"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ehonou",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ぱらぱら。\nぶあついページをめくりだした。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ehonou",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-move"
+      },
+      {
+        "text": "これもよい。\nいや、こちらもすてがたい。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "ehonou"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ehonou",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ぱらぱら、ぱらぱら。\n金のくつが、こつこつ鳴る。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ehonou",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "王さま、みんなまってるよ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ehonou",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "いかん。\n「みじかい話」はどこだ？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "ehonou"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ehonou",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "本を見なくても大じょうぶ。\n今、言いたいことは？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ehonou",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "えほん王は、そっと本をとじた。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ehonou",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "switch-press"
+      },
+      {
+        "text": "……おまたせ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "ehonou"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ehonou",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "うん！\n今日いちばん、ぴったりの一言！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ehonou",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-3"
+      }
+    ],
+    "updatedAt": 1789954505800
+  }
+}

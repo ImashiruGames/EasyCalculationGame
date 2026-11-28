@@ -2,101 +2,10 @@
   "version": 1,
   "story": {
     "id": "story-dex-kurisage",
-    "name": "クリサージの十と一",
+    "name": "しっぽのおしゃれ",
     "pages": [
       {
-        "text": "十のくらいから\n一のくらいへ光がうつった",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "kurisage",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "クリサージは\nひとつかりるで\n数をわけた",
-        "speaker": {
-          "kind": "right"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "kurisage",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "sway",
-            "effect": "glow"
-          }
-        ],
-        "soundEffectId": "transition-1"
-      },
-      {
-        "text": "イマシルは\n「十が一に来た！」って\n目を丸くした",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "kurisage",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "くらいメモ",
+        "text": "クリサージが、青い石を\n大じそうに、かかえている。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,9 +14,9 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -116,64 +25,20 @@
             "kind": "actor",
             "actorId": "kurisage",
             "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.88,
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
             "flipX": false,
             "motion": "none",
             "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "くらいメモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "十から一へ",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "わけて考える",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
           }
         ]
       },
       {
-        "text": "一のくらいに\n小さな力がふえた",
+        "text": "大きなものを、小さく分けて\nみんなのかざりにするんだ。",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "kurisage"
         },
         "placements": [
           {
@@ -182,25 +47,365 @@
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
             "kind": "actor",
             "actorId": "kurisage",
             "side": "right",
-            "x": 286,
+            "x": 282,
             "y": 430,
-            "scale": 1,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "きれいな石だね。\nわたしも、ひもを通すよ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kurisage",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "石を小さく分けて、みがく。\n耳用、首用、ぼうし用。\n形は、少しずつちがっている。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kurisage",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "glow"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "小さな子には、かるい石。\n走る子には、じゃまにならない石。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "kurisage"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kurisage",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "みんなのことを\nよく知っているんだね。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kurisage",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "夕方には、石がなくなった。\nクリサージは、手を見つめる。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kurisage",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "あっ。\n自分の分を作っていない。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "kurisage"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kurisage",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "stunned"
+      },
+      {
+        "text": "後ろを見てごらん。\nとっても大きいのがあるよ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kurisage",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "長いしっぽの先には、\n青くて、りっぱな石かざり。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kurisage",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
             "flipX": false,
             "motion": "sway",
             "effect": "glow"
           }
         ]
+      },
+      {
+        "text": "これは、しっぽだから……。\nあれ。これが一番きれい？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "kurisage"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kurisage",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "うん。走るとゆれるし、\nなくさないし、ぴったりだよ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kurisage",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "その日からクリサージは、\n後ろむきでも、\n「すてきだね」と言われている。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kurisage",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": true,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-move"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789969788234
   }
 }

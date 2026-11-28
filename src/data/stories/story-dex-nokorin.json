@@ -2,101 +2,10 @@
   "version": 1,
   "story": {
     "id": "story-dex-nokorin",
-    "name": "ノコリンの木のみ数え",
+    "name": "おやつがついてくる",
     "pages": [
       {
-        "text": "木のみが\n少しだけのこっていた",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "nokorin",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "ノコリンは\nのこりキックで\n木のみをならべた",
-        "speaker": {
-          "kind": "right"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "nokorin",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          }
-        ],
-        "soundEffectId": "puyon"
-      },
-      {
-        "text": "イマシルは\nのこった数だけ\nゆびを立てた",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "nokorin",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "木のみメモ",
+        "text": "ノコリンは、木のみを数えて\n小さなふくろにしまっている。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,9 +14,9 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -116,64 +25,20 @@
             "kind": "actor",
             "actorId": "nokorin",
             "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.88,
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
             "flipX": false,
             "motion": "none",
             "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "木のみメモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "のこりを数える",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "ぴょんと引く",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
           }
         ]
       },
       {
-        "text": "木のみは\n小さな山になった",
+        "text": "その大きなどんぐりは、\nふくろに入らないね。",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
@@ -182,25 +47,376 @@
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
             "kind": "actor",
             "actorId": "nokorin",
             "side": "right",
-            "x": 286,
+            "x": 282,
             "y": 430,
-            "scale": 1,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ノコッ。\n（だから、なくさない工ふう。）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "nokorin"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "nokorin",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ノコリンが歩き出すと、\n大きなどんぐりも、ころり。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "nokorin",
+            "side": "right",
+            "x": 307,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": -25,
+              "startY": 0,
+              "speed": 180
+            }
+          }
+        ],
+        "soundEffectId": "cute-footstep"
+      },
+      {
+        "text": "あれ？\nどんぐりが、ついてくる。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "nokorin",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "止まれば、どんぐりも止まる。\nまた歩くと、ころころついてくる。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "nokorin",
+            "side": "right",
+            "x": 270,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": 37,
+              "startY": 0,
+              "speed": 180
+            }
+          }
+        ],
+        "soundEffectId": "cute-move"
+      },
+      {
+        "text": "もしかして、生きてるの？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "nokorin",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ノコノコ。\n（ひもで、つないであるの。）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "nokorin"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "nokorin",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "細い草のひもが、\nどんぐりとふくろをつないでいた。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "nokorin",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "なるほど。\nでも、さか道はどうなるの？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "nokorin",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "どんぐりが先に、ころころ。\nノコリンは後ろを、ぴょこぴょこ。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "nokorin",
+            "side": "right",
+            "x": 301,
+            "y": 411,
+            "scale": 1.04,
             "flipX": false,
             "motion": "bounce",
             "effect": "none"
           }
+        ],
+        "soundEffectId": "jump"
+      },
+      {
+        "text": "ノコー！\n（おやつ、ゆっくり歩いて！）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "nokorin"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "nokorin",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
         ]
+      },
+      {
+        "text": "帰りは、おやつがあんないだね。\nわたしも後ろで見てるよ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "nokorin",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-3"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789969788244
   }
 }

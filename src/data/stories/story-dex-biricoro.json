@@ -2,101 +2,10 @@
   "version": 1,
   "story": {
     "id": "story-dex-biricoro",
-    "name": "ビリコロの草ライト",
+    "name": "草のあかりや",
     "pages": [
       {
-        "text": "草の先が\n少しだけ光った",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "biricoro",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "ビリコロは\nビリタッチで\n電気をぽん",
-        "speaker": {
-          "kind": "right"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "biricoro",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "glow"
-          }
-        ],
-        "soundEffectId": "jan"
-      },
-      {
-        "text": "「小さな電気だね」\nイマシルは目を細めた",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "biricoro",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "電気メモ",
+        "text": "丸い体に電気をためて、\nビリコロは夕方の草むらへ。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,9 +14,9 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -116,91 +25,663 @@
             "kind": "actor",
             "actorId": "biricoro",
             "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.88,
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
             "flipX": false,
-            "motion": "none",
+            "motion": "pulse",
             "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "電気メモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "草を光らせる",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "ちょっとだけ",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
           }
         ]
       },
       {
-        "text": "光った草が\n帰り道のしるしになった",
+        "text": "ほっぺがぴかぴか。\nこれから何をするの？",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 98,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
             "kind": "actor",
             "actorId": "biricoro",
             "side": "right",
-            "x": 286,
+            "x": 280,
             "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ビリ。\n（道に、あかりをつける）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "biricoro"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "biricoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "草にちょん。\n一つ、また一つ。\n小さな光が道にならんだ。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 177,
+            "y": 502,
             "scale": 1,
             "flipX": false,
-            "motion": "bounce",
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 0,
+                  "y": -12
+                },
+                {
+                  "x": 4,
+                  "y": -4
+                },
+                {
+                  "x": 12,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 0,
+                  "y": 12
+                },
+                {
+                  "x": -4,
+                  "y": 4
+                },
+                {
+                  "x": -12,
+                  "y": 0
+                },
+                {
+                  "x": -4,
+                  "y": -4
+                }
+              ],
+              "closed": true,
+              "fillColor": "#e2fa94",
+              "strokeColor": "#e2fa94",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 218,
+            "y": 489,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 0,
+                  "y": -12
+                },
+                {
+                  "x": 4,
+                  "y": -4
+                },
+                {
+                  "x": 12,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 0,
+                  "y": 12
+                },
+                {
+                  "x": -4,
+                  "y": 4
+                },
+                {
+                  "x": -12,
+                  "y": 0
+                },
+                {
+                  "x": -4,
+                  "y": -4
+                }
+              ],
+              "closed": true,
+              "fillColor": "#e2fa94",
+              "strokeColor": "#e2fa94",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 259,
+            "y": 510,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 0,
+                  "y": -12
+                },
+                {
+                  "x": 4,
+                  "y": -4
+                },
+                {
+                  "x": 12,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 0,
+                  "y": 12
+                },
+                {
+                  "x": -4,
+                  "y": 4
+                },
+                {
+                  "x": -12,
+                  "y": 0
+                },
+                {
+                  "x": -4,
+                  "y": -4
+                }
+              ],
+              "closed": true,
+              "fillColor": "#e2fa94",
+              "strokeColor": "#e2fa94",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "biricoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "やさしいあかりだね。\n足もとがよく見える！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "biricoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ビリコロはとくいになって、\n右の草にも、左の草にも。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "biricoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "sway",
             "effect": "glow"
           }
         ]
+      },
+      {
+        "text": "あれ、道はこっちだよ？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "biricoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "光は道からそれて、\n丸い形につながっていた。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 196,
+            "y": 483,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 0,
+                  "y": -12
+                },
+                {
+                  "x": 4,
+                  "y": -4
+                },
+                {
+                  "x": 12,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 0,
+                  "y": 12
+                },
+                {
+                  "x": -4,
+                  "y": 4
+                },
+                {
+                  "x": -12,
+                  "y": 0
+                },
+                {
+                  "x": -4,
+                  "y": -4
+                }
+              ],
+              "closed": true,
+              "fillColor": "#e2fa94",
+              "strokeColor": "#e2fa94",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 224,
+            "y": 509,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 0,
+                  "y": -12
+                },
+                {
+                  "x": 4,
+                  "y": -4
+                },
+                {
+                  "x": 12,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 0,
+                  "y": 12
+                },
+                {
+                  "x": -4,
+                  "y": 4
+                },
+                {
+                  "x": -12,
+                  "y": 0
+                },
+                {
+                  "x": -4,
+                  "y": -4
+                }
+              ],
+              "closed": true,
+              "fillColor": "#e2fa94",
+              "strokeColor": "#e2fa94",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 256,
+            "y": 480,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 0,
+                  "y": -12
+                },
+                {
+                  "x": 4,
+                  "y": -4
+                },
+                {
+                  "x": 12,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 0,
+                  "y": 12
+                },
+                {
+                  "x": -4,
+                  "y": 4
+                },
+                {
+                  "x": -12,
+                  "y": 0
+                },
+                {
+                  "x": -4,
+                  "y": -4
+                }
+              ],
+              "closed": true,
+              "fillColor": "#e2fa94",
+              "strokeColor": "#e2fa94",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "biricoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "ビリ！\n（ぼくの顔！）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "biricoro"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "biricoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "あかりやさんが、\n絵をかく人になっちゃった。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "biricoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "二人で、道の光を足した。\n丸い顔の絵は、そのまま。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "biricoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "glow"
+          }
+        ],
+        "soundEffectId": "cute-move"
+      },
+      {
+        "text": "帰り道の目じるしは、\n大きなビリコロの顔。\nこれは、まよわないね！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "biricoro",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-3"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789969745224
   }
 }

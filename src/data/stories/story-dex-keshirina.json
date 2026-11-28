@@ -1,0 +1,380 @@
+{
+  "version": 1,
+  "story": {
+    "id": "story-dex-keshirina",
+    "name": "まっ白のおめかし",
+    "pages": [
+      {
+        "text": "左右のリボンが、ひらり。\nケシリーナは、きれいずき。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "keshirina",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "その白いおようふく、\nいつもぴかぴかだね。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "keshirina",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "今日は、ノートのそうじ。\n文字のまわりを、ていねいに。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "keshirina",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-move"
+      },
+      {
+        "text": "ケシリ♪\n（文字はのこして、\nよごれだけ！）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "keshirina"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "keshirina",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ノートがきれいになった。\nでも、白いほっぺに黒いすじ。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "keshirina",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ほっぺが、黒くなったよ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "keshirina",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ケシリーナは、かがみを見た。\n左に一本、右にも一本。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "keshirina",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ケシリ……？\n（おひげに見える？）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "keshirina"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "keshirina",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ねこみたい。\nにゃーって言ってみて。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "keshirina",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "にゃー。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "keshirina"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "keshirina",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "その日は、ほっぺのおそうじを\n少しだけ後回しにした。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "keshirina",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "きれいずきにも、\nおひげの日があるんだね。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "keshirina",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-1"
+      }
+    ],
+    "updatedAt": 1789954505803
+  }
+}

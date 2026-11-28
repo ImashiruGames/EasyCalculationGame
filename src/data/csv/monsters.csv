@@ -5,9 +5,9 @@ morileaf,モリリーフ,picoleaf,くさ,standard,3,31,145,リーフタップ|�
 mokotane,モコタネ,mokotane,くさ,fast,1,10,120,わたげパンチ|ころころ,ひなたぼっこが好き たいようの力でぐんぐんせいちょうする,FALSE,mokotane.webp,100,,TRUE,6
 mokoleaf,モコリーフ,mokotane,くさ,fast,2,20,160,わたげパンチ|リーフクッション,はっぱまじりのわたげでたいようエネルギーをたくわえるよ,FALSE,mokoleaf.webp,140,,TRUE,12
 haneppu,ハネップ,haneppu,くさ,fast,1,22,55,はねキック|くさむらダッシュ,長い耳で 風をよみ くさをぬける。ほんとはさみしがりや,FALSE,haneppu.webp,100,,FALSE,9
-hanahana,ハナハナ,hanahana,くさ,standard,1,14,80,つぼみタッチ|あまいかおり,つぼみをゆらして 朝の光をあつめる。,FALSE,hanahana.webp,100,,FALSE,
-hanabell,ハナベル,hanahana,くさ,standard,2,21,112,つぼみタッチ|はなびらスピン,花びらを回して、まわりに小さな風を作る。,FALSE,hanabell.webp,130,,FALSE,
-hanalord,ハナロード,hanahana,くさ,standard,3,34,100,はなびらスピン|フラワーエール,大きな花で なかまをてらす。,FALSE,hanalord.webp,160,,FALSE,
+hanahana,ハナハナ,hanahana,くさ,standard,1,14,80,つぼみタッチ|あまいかおり,つぼみをゆらして 朝の光をあつめる。,FALSE,hanahana.webp,100,,TRUE,5
+hanabell,ハナベル,hanahana,くさ,standard,2,21,112,つぼみタッチ|はなびらスピン,花びらを回して、まわりに小さな風を作る。,FALSE,hanabell.webp,130,,TRUE,5
+hanalord,ハナロード,hanahana,くさ,standard,3,34,100,はなびらスピン|フラワーエール,大きな花で なかまをてらす。,FALSE,hanalord.webp,160,,TRUE,5
 kororin,コロリン,kororin,くさ,fast,1,24,60,ころがる|くさだんご,丸いからだで さかをころがる。,FALSE,kororin.webp,100,,FALSE,
 midorin,ミドリン,midorin,くさ,fast,1,13,72,みどりキック|ぴょんステップ,みどりの足あとで 元気にはねる。,FALSE,midorin.webp,100,,FALSE,
 midorian,ミドリアン,midorin,くさ,fast,2,30,130,みどりキック|リーフジャンプ,ジャンプで はっぱがふわりとまう。,FALSE,midorian.webp,140,,FALSE,

@@ -2,101 +2,10 @@
   "version": 1,
   "story": {
     "id": "story-dex-chirichiri",
-    "name": "チリコードの光線",
+    "name": "光のサイン",
     "pages": [
       {
-        "text": "ジグザグの光が\nじめんに走った",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "chirichiri",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "チリコードは\nスパークキックで\n線をのこした",
-        "speaker": {
-          "kind": "right"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "chirichiri",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "glow"
-          }
-        ],
-        "soundEffectId": "transition-1"
-      },
-      {
-        "text": "イマシルは\n光の線を\nゆびでなぞった",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "chirichiri",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "光線メモ",
+        "text": "首もとのギザギザもように、\nプラグの形のしっぽ。\nチリコードがかけてくる。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,9 +14,9 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -116,91 +25,435 @@
             "kind": "actor",
             "actorId": "chirichiri",
             "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.88,
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
             "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
+            "motion": "move",
             "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "光線メモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "ジグザグ走る",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "線がのこる",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
+            "motionMove": {
+              "startX": 35,
+              "startY": 0,
+              "speed": 230
             }
           }
-        ]
+        ],
+        "soundEffectId": "fast-dash"
       },
       {
-        "text": "線の先で\nチリコードがもう一回光った",
+        "text": "今日は、光でサインを書くよ！",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "chirichiri"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 98,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
             "kind": "actor",
             "actorId": "chirichiri",
             "side": "right",
-            "x": 286,
+            "x": 280,
             "y": 430,
-            "scale": 1,
+            "scale": 1.08,
             "flipX": false,
-            "motion": "bounce",
-            "effect": "glow"
+            "motion": "none",
+            "effect": "none"
           }
         ]
+      },
+      {
+        "text": "サイン？\nどうやって書くの？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "chirichiri",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "チリコードがジグザグに走る。\n後ろに光の線がのこった。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 230,
+            "y": 497,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -65,
+                  "y": 0
+                },
+                {
+                  "x": -32,
+                  "y": -18
+                },
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 31,
+                  "y": -18
+                },
+                {
+                  "x": 63,
+                  "y": 0
+                }
+              ],
+              "closed": false,
+              "fillColor": "#fff3a1",
+              "strokeColor": "#ead267",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "chirichiri",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "slide",
+            "effect": "glow"
+          }
+        ],
+        "soundEffectId": "fast-dash"
+      },
+      {
+        "text": "かっこいい、かみなりの絵！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "chirichiri",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ちがうよ。\n「チリコード」って書いたんだ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "chirichiri"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "chirichiri",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ご、ごめん。\n字も、ものすごくギザギザ！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "chirichiri",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "stunned"
+      },
+      {
+        "text": "チリコードは考えた。\nもう一ど走って、\nもっと大きなギザギザをえがく。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "chirichiri",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "slide",
+            "effect": "glow"
+          }
+        ],
+        "soundEffectId": "fast-dash"
+      },
+      {
+        "text": "大きさのせいじゃないよ！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "chirichiri",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "わかった。\nこの形を、ぼくのしるしにする。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "chirichiri"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "chirichiri",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "イマシルは紙に、\n同じギザギザをうつした。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "chirichiri",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chalk-write"
+      },
+      {
+        "text": "これなら、いつでも思い出せる。\n光がきえても、大じょうぶ！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "chirichiri",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "いいね！\nじゃあ、今日からきみも、\nぼくのサインが書ける人だ！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "chirichiri"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "chirichiri",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-2"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789969745247
   }
 }

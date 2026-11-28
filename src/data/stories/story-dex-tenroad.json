@@ -2,101 +2,10 @@
   "version": 1,
   "story": {
     "id": "story-dex-tenroad",
-    "name": "テンロードのまとまりベル",
+    "name": "かねの休日",
     "pages": [
       {
-        "text": "十のまとまりが\n道にずらり",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "tenroad",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 0.92,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "テンロードは\nぴったり10で\nかねを鳴らした",
-        "speaker": {
-          "kind": "right"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "tenroad",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 0.92,
-            "flipX": false,
-            "motion": "none",
-            "effect": "glow"
-          }
-        ],
-        "soundEffectId": "jajaan"
-      },
-      {
-        "text": "イマシルは\n「十こで一つなんだね」って\nうなずいた",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "tenroad",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 0.92,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "まとまりメモ",
+        "text": "テンロードの金のかねは、\n玉が十こそろうと鳴る。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,9 +14,9 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -116,64 +25,20 @@
             "kind": "actor",
             "actorId": "tenroad",
             "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.8096,
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
             "flipX": false,
             "motion": "none",
             "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "まとまりメモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "十こずつ",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "かねを鳴らす",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
           }
         ]
       },
       {
-        "text": "かねの音で\n道がまっすぐ見えた",
+        "text": "いつも森に合図してるね。\n今日はお休みにしたら？",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
@@ -182,25 +47,365 @@
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
             "kind": "actor",
             "actorId": "tenroad",
             "side": "right",
-            "x": 286,
+            "x": 282,
             "y": 430,
-            "scale": 0.92,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "そうしよう。\n今日のかねは、ひと休み。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "tenroad"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tenroad",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "鳥も虫も、今日はそっと。\n木かげで、のんびり。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tenroad",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "……しずかだな。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "tenroad"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tenroad",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "体のまわりの丸い道を、\n玉が一つ、ころりと走る。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tenroad",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-move"
+      },
+      {
+        "text": "九こ。あと一つで……。\nいや、今日は休みだった。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "tenroad"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tenroad",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "かねが鳴らないと、\nちょっとさみしい？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tenroad",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "うむ。そこで、\nわたしのおやつの合図だけ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "tenroad"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tenroad",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ころり。ちりん！\nたちまち森から、\nおなかをすかせた声がする。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tenroad",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
             "flipX": false,
             "motion": "none",
             "effect": "glow"
           }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "みんな、おやつの合図だけは\n聞きのがさないね。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tenroad",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
         ]
+      },
+      {
+        "text": "では、いっしょに休もう。\nお茶会なら、お休みだ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "tenroad"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tenroad",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "その日のかねは一回だけ。\nおかわりの声は、何十回。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "tenroad",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-3"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789969788194
   }
 }

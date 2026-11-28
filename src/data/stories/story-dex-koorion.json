@@ -2,101 +2,10 @@
   "version": 1,
   "story": {
     "id": "story-dex-koorion",
-    "name": "コオリオンの出口線",
+    "name": "出口と二本の角",
     "pages": [
       {
-        "text": "白い線が\nこおりの上を走った",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "koorion",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "コオリオンは\nこおりのつぶで\n線を引いた",
-        "speaker": {
-          "kind": "right"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "koorion",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "sway",
-            "effect": "glow"
-          }
-        ],
-        "soundEffectId": "transition-1"
-      },
-      {
-        "text": "「出口まで一本道だ」\nイマシルは手をふった",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "koorion",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "出口メモ",
+        "text": "こおりのほらあなで、\nコオリオンが道をえがく。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,9 +14,9 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -116,75 +25,319 @@
             "kind": "actor",
             "actorId": "koorion",
             "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.88,
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "glow"
+          }
+        ]
+      },
+      {
+        "text": "この線をたどれば、\n出口までまよわないよ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "koorion"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 205,
+            "y": 490,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -40,
+                  "y": 0
+                },
+                {
+                  "x": 25,
+                  "y": 0
+                },
+                {
+                  "x": 25,
+                  "y": -22
+                },
+                {
+                  "x": 70,
+                  "y": -22
+                }
+              ],
+              "closed": false,
+              "fillColor": "#b9efff",
+              "strokeColor": "#76bad5",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
           },
           {
-            "kind": "textBox",
+            "kind": "actor",
+            "actorId": "koorion",
             "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
             "flipX": false,
             "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "出口メモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "線を引く",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "出口をおしえる",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
+            "effect": "none"
           }
-        ]
+        ],
+        "soundEffectId": "chalk-write"
       },
       {
-        "text": "線の先に\n空の色が見えた",
+        "text": "二本の角がぴかぴか。\nあんないもじょうずだね！",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 98,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "koorion",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "右へ。左へ。\n線の先には、小さな出口。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "koorion",
+            "side": "right",
+            "x": 296,
+            "y": 405,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": -25,
+              "startY": 25,
+              "speed": 180
+            }
+          }
+        ],
+        "soundEffectId": "cute-footstep"
+      },
+      {
+        "text": "さあ、どうぞ！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "koorion"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "koorion",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ありがとう。\nきみも出ておいで。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "koorion",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "コオリオンは立ち止まった。\nりっぱな角が、\n出口より広かった。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "koorion",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "shoe-brake"
+      },
+      {
+        "text": "……道は合ってる。\n角のほうが、大きい。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "koorion"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "koorion",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "よこをむいたらどうかな？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
             "flipX": false,
             "motion": "sway",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "koorion",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "よこむきで、そろそろ。\n二本の角も、ぶじ通った。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
             "effect": "none"
           },
           {
@@ -193,14 +346,84 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 1,
+            "scale": 1.08,
+            "flipX": true,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": 35,
+              "startY": 0,
+              "speed": 70
+            }
+          }
+        ],
+        "soundEffectId": "supo"
+      },
+      {
+        "text": "あ、線を足さなきゃ。\n「ここから、よこ歩き」！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "koorion"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "koorion",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
             "effect": "glow"
           }
-        ]
+        ],
+        "soundEffectId": "chalk-write"
+      },
+      {
+        "text": "わたしにはいらないけど、\nきみには大じな道しるべだね。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "koorion",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-1"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789969745174
   }
 }

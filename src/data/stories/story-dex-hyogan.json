@@ -2,101 +2,10 @@
   "version": 1,
   "story": {
     "id": "story-dex-hyogan",
-    "name": "ヒョウガンの足元道",
+    "name": "止まるおしごと",
     "pages": [
       {
-        "text": "ヒョウガンが止まると\n足元が白くなった",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "hyogan",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 0.9,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "ヒョウガンは\nスノーカーブで\n道を作った",
-        "speaker": {
-          "kind": "right"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "hyogan",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 0.9,
-            "flipX": false,
-            "motion": "none",
-            "effect": "glow"
-          }
-        ],
-        "soundEffectId": "doon"
-      },
-      {
-        "text": "「ここなら歩ける」\nイマシルはそっと一歩",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "hyogan",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 0.9,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "足元メモ",
+        "text": "頭もかたも、こおりのよろい。\nヒョウガンは今日も、\n池のそばで立っている。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,9 +14,9 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -116,91 +25,437 @@
             "kind": "actor",
             "actorId": "hyogan",
             "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.792,
+            "x": 280,
+            "y": 430,
+            "scale": 1.22,
             "flipX": false,
             "motion": "none",
             "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "足元メモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "止まると道",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "大きなこおり",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
           }
         ]
       },
       {
-        "text": "こおりの道は\n月みたいに光った",
+        "text": "かっこいい！\n何をまもってるの？",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 98,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
             "kind": "actor",
             "actorId": "hyogan",
             "side": "right",
-            "x": 286,
+            "x": 280,
             "y": 430,
-            "scale": 0.9,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ここを、すべる子たちだ。\n足元を見てごらん。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "hyogan"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hyogan",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.22,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "止まった足の下から、\nこおりの道がのびている。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 190,
+            "y": 506,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -48,
+                  "y": -8
+                },
+                {
+                  "x": -30,
+                  "y": -18
+                },
+                {
+                  "x": 32,
+                  "y": -18
+                },
+                {
+                  "x": 50,
+                  "y": -3
+                },
+                {
+                  "x": 34,
+                  "y": 14
+                },
+                {
+                  "x": -32,
+                  "y": 14
+                }
+              ],
+              "closed": true,
+              "fillColor": "#b9efff",
+              "strokeColor": "#76bad5",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hyogan",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.22,
             "flipX": false,
             "motion": "none",
             "effect": "glow"
           }
         ]
+      },
+      {
+        "text": "きみがスケート場を\n作ってるんだ！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hyogan",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "うむ。\nみんながよろこぶからな。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "hyogan"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hyogan",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.22,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "一時間たった。\nヒョウガンは、まだ立っている。\n右足が、少しぴくり。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hyogan",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.22,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "もしかして、足がつかれた？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hyogan",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "……少し。\n本当は、わたしもすべりたい。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "hyogan"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hyogan",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "じゃあ、ここで休けい！\nみんなにも声をかけよう。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hyogan",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "women-ou"
+      },
+      {
+        "text": "すいてきた道へ、すいーっ。\nよろいの下の白いおなかが、\nうれしそうにゆれた。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hyogan",
+            "side": "right",
+            "x": 296,
+            "y": 410,
+            "scale": 1.14,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": -38,
+              "startY": 20,
+              "speed": 130
+            }
+          }
+        ],
+        "soundEffectId": "cute-move"
+      },
+      {
+        "text": "むっ。\n止まった先に、\nまた道ができたぞ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "hyogan"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hyogan",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "あそんでも、スケート場作り！\n今日はきみが、\n一番あそんでいい日だよ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hyogan",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.14,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-2"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789969745185
   }
 }

@@ -2,101 +2,10 @@
   "version": 1,
   "story": {
     "id": "story-dex-lumina",
-    "name": "ルミナのむねライト",
+    "name": "星のおへんじ",
     "pages": [
       {
-        "text": "ルミナのむねに\n小さな光がともった",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "lumina",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "ルミナは\nルミライトで\n夜を歩いた",
-        "speaker": {
-          "kind": "right"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "lumina",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "sway",
-            "effect": "glow"
-          }
-        ],
-        "soundEffectId": "jan"
-      },
-      {
-        "text": "イマシルは\n光を見ながら\nゆっくりついて行く",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "lumina",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "むね光メモ",
+        "text": "夜の道を、小さな星が\nぽうっと歩いて来た。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,9 +14,9 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -116,64 +25,26 @@
             "kind": "actor",
             "actorId": "lumina",
             "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.88,
+            "x": 281,
+            "y": 430,
+            "scale": 1.12,
             "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "むね光メモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "小さな光",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "夜を歩く",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
+            "motion": "move",
+            "effect": "glow",
+            "motionMove": {
+              "startX": 50,
+              "startY": 0,
+              "speed": 65
             }
           }
-        ]
+        ],
+        "soundEffectId": "piko"
       },
       {
-        "text": "光はあたたかくて\n家みたいだった",
+        "text": "ルミナ、こんばんは。\n今からおさんぽ？",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
@@ -182,9 +53,9 @@
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
@@ -193,14 +64,478 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 1,
+            "scale": 1.12,
             "flipX": false,
-            "motion": "sway",
-            "effect": "glow"
+            "motion": "none",
+            "effect": "none"
           }
         ]
+      },
+      {
+        "text": "むねの星が、一回ぴかっ。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "lumina",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "pulse",
+            "effect": "glow"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "一回で「うん」かな。\nじゃあ、わたしもいっしょに？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "lumina",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "こんどは、二回。\nぴかっ、ぴかっ。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "lumina",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "pulse",
+            "effect": "glow"
+          }
+        ],
+        "soundEffectId": "switch-press"
+      },
+      {
+        "text": "二回は「だめ」……？\nごめん、しつれいしたね。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "lumina",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ルミナはあわてて\nイマシルの前へ回った。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "lumina",
+            "side": "right",
+            "x": 246,
+            "y": 430,
+            "scale": 1,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": 62,
+              "startY": 0,
+              "speed": 160
+            }
+          }
+        ],
+        "soundEffectId": "cute-move"
+      },
+      {
+        "text": "一回ぴかっ。\nそして、足もとに二回。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 195,
+            "y": 482,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -136,
+                  "y": 27
+                },
+                {
+                  "x": -70,
+                  "y": 5
+                },
+                {
+                  "x": -26,
+                  "y": 24
+                },
+                {
+                  "x": 43,
+                  "y": -14
+                },
+                {
+                  "x": 125,
+                  "y": -30
+                }
+              ],
+              "closed": false,
+              "fillColor": "#fff4b5",
+              "strokeColor": "#d4bf57",
+              "strokeWidth": 9,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "lumina",
+            "side": "right",
+            "x": 246,
+            "y": 430,
+            "scale": 1,
+            "flipX": false,
+            "motion": "pulse",
+            "effect": "glow"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "あっ。そこに石が二つ！\n教えてくれていたんだ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 195,
+            "y": 482,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -136,
+                  "y": 27
+                },
+                {
+                  "x": -70,
+                  "y": 5
+                },
+                {
+                  "x": -26,
+                  "y": 24
+                },
+                {
+                  "x": 43,
+                  "y": -14
+                },
+                {
+                  "x": 125,
+                  "y": -30
+                }
+              ],
+              "closed": false,
+              "fillColor": "#fff4b5",
+              "strokeColor": "#d4bf57",
+              "strokeWidth": 9,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "lumina",
+            "side": "right",
+            "x": 246,
+            "y": 430,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "石をよけると、\n星はやわらかく光った。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 195,
+            "y": 482,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -136,
+                  "y": 27
+                },
+                {
+                  "x": -70,
+                  "y": 5
+                },
+                {
+                  "x": -26,
+                  "y": 24
+                },
+                {
+                  "x": 43,
+                  "y": -14
+                },
+                {
+                  "x": 125,
+                  "y": -30
+                }
+              ],
+              "closed": false,
+              "fillColor": "#fff4b5",
+              "strokeColor": "#d4bf57",
+              "strokeWidth": 9,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "lumina",
+            "side": "right",
+            "x": 246,
+            "y": 430,
+            "scale": 1,
+            "flipX": false,
+            "motion": "pulse",
+            "effect": "glow"
+          }
+        ],
+        "soundEffectId": "gauge-heal-1"
+      },
+      {
+        "text": "ありがとう。\n光のことば、少しわかった。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "lumina",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "うれしいルミナは\nぴかぴかぴかぴかぴか！",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "lumina",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "pulse",
+            "effect": "glow"
+          }
+        ],
+        "soundEffectId": "level-up"
+      },
+      {
+        "text": "ま、まって！\n今の長いおへんじは\nまだ読めないよ！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "lumina",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-1"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789969801195
   }
 }

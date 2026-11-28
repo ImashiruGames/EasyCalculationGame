@@ -2,12 +2,13 @@
   "version": 1,
   "story": {
     "id": "story-dex-pururunrun",
-    "name": "プルルンルンのしずくあそび",
+    "name": "ぷるぷるのよいん",
     "pages": [
       {
-        "text": "しずくが\nぷるぷるの体をころがった",
+        "text": "わあ、ぷるぷる！\nほっぺも、手も、足も！",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
@@ -16,7 +17,7 @@
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -27,48 +28,19 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 1,
+            "scale": 1.12,
             "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "プルルンルンは\nぷるタッチで\nしずくをはねかえした",
-        "speaker": {
-          "kind": "right"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "pururunrun",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
+            "motion": "pulse",
             "effect": "none"
           }
         ],
         "soundEffectId": "puyon"
       },
       {
-        "text": "イマシルのほっぺに\n一つだけしずくがぽん",
+        "text": "ぷるるん♪\n（しずくとあそぼう）",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "pururunrun"
         },
         "placements": [
           {
@@ -77,9 +49,9 @@
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "bounce",
+            "motion": "none",
             "effect": "none"
           },
           {
@@ -88,15 +60,16 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 1,
+            "scale": 1.12,
             "flipX": false,
-            "motion": "none",
+            "motion": "bounce",
             "effect": "none"
           }
-        ]
+        ],
+        "soundEffectId": "piko"
       },
       {
-        "text": "ぷるぷるメモ",
+        "text": "ぽたり。水を一つぶ\n頭の上でうけ止めた。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,86 +78,11 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "pururunrun",
-            "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.88,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "ぷるぷるメモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "しずくとあそぶ",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "やわらかい体",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "text": "しずくはわらうみたいに\nまたはねた",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
@@ -193,14 +91,296 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 1,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "tear-drop"
+      },
+      {
+        "text": "ぷるるるるる……。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "pururunrun"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "pururunrun",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "pulse",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "puyon"
+      },
+      {
+        "text": "しずくは止まったのに、\nまだ体がゆれてる。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "pururunrun",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "pulse",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "プルルンルンは\nすまし顔でおじぎした。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "pururunrun",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ぷるるん。\n（どうも、どうも）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "pururunrun"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "pururunrun",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-move"
+      },
+      {
+        "text": "おじぎで、また\nぷるぷるがはじまった。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "pururunrun",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "pulse",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "puyon"
+      },
+      {
+        "text": "うごくたびに、\nさいごのごあいさつが\n長くなるね。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "pururunrun",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "pulse",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "そこでイマシルも\n手をふらず、にっこり。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "pururunrun",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "pulse",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ぷるっ！\n（にっこり、うれしい！）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "pururunrun"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "pururunrun",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
             "flipX": false,
             "motion": "bounce",
             "effect": "none"
           }
-        ]
+        ],
+        "soundEffectId": "jump"
+      },
+      {
+        "text": "ああ、うれしくても\nゆれちゃうんだ！\nまた明日までゆれてそう。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "pururunrun",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "pulse",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-3"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789969801155
   }
 }

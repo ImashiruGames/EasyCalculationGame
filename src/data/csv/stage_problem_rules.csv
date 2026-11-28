@@ -288,3 +288,12 @@ g2-nagasa-hitotsu-tasu-hiku,1,,measurement,plus,,0,99,0,99,0,198,,,,,,,,,,,,,,,,
 g2-nagasa-hitotsu-tasu-hiku,2,,measurement,minus,,0,99,0,99,0,198,,,,,,,,,,,,,,,,,,,,,,,,mixedSimpleArithmetic
 g2-nagasa-matome,1,,measurement,plus,,0,99,0,99,0,198,,,,,,,,,,,,,,,,,,,,,,,,mixedArithmetic
 g2-nagasa-matome,2,,measurement,minus,,0,99,0,99,0,198,,,,,,,,,,,,,,,,,,,,,,,,mixedArithmetic
+g2-kakezan-ichinodan-ordered,1,,integer,times,result,1,1,1,9,0,99,,,,,,,,,,,,,,,,,,,,,,,,
+g2-kakezan-ninodan-ordered,1,,integer,times,result,2,2,1,9,0,99,,,,,,,,,,,,,,,,,,,,,,,,
+g2-kakezan-sannodan-ordered,1,,integer,times,result,3,3,1,9,0,99,,,,,,,,,,,,,,,,,,,,,,,,
+g2-kakezan-yonnodan-ordered,1,,integer,times,result,4,4,1,9,0,99,,,,,,,,,,,,,,,,,,,,,,,,
+g2-kakezan-gonodan-ordered,1,,integer,times,result,5,5,1,9,0,99,,,,,,,,,,,,,,,,,,,,,,,,
+g2-kakezan-rokunodan-ordered,1,,integer,times,result,6,6,1,9,0,99,,,,,,,,,,,,,,,,,,,,,,,,
+g2-kakezan-nananodan-ordered,1,,integer,times,result,7,7,1,9,0,99,,,,,,,,,,,,,,,,,,,,,,,,
+g2-kakezan-hachinodan-ordered,1,,integer,times,result,8,8,1,9,0,99,,,,,,,,,,,,,,,,,,,,,,,,
+g2-kakezan-kyunodan-ordered,1,,integer,times,result,9,9,1,9,0,99,,,,,,,,,,,,,,,,,,,,,,,,

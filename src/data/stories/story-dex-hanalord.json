@@ -2,12 +2,12 @@
   "version": 1,
   "story": {
     "id": "story-dex-hanalord",
-    "name": "ハナロードの花ライト",
+    "name": "王さまのお茶会",
     "pages": [
       {
-        "text": "森の道が\n大きな花で明るくなった",
+        "text": "花のかんむりに\nはっぱのマント。\nハナロードは 草原の王さま。",
         "speaker": {
-          "kind": "left"
+          "kind": "narration"
         },
         "placements": [
           {
@@ -16,7 +16,7 @@
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.82,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -27,46 +27,51 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 0.9,
+            "scale": 1.18,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": 0,
+              "startY": 35,
+              "speed": 65
+            }
+          }
+        ],
+        "soundEffectId": "trumpet-fanfare"
+      },
+      {
+        "text": "夜には 花を光らせ\nなかまの道をてらす。\n今日は、お茶会だ。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.82,
             "flipX": false,
             "motion": "none",
             "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hanalord",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.18,
+            "flipX": false,
+            "motion": "none",
+            "effect": "glow"
           }
         ]
       },
       {
-        "text": "ハナロードは\nはなびらスピンで\n光をまいた",
-        "speaker": {
-          "kind": "right"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "hanalord",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 0.9,
-            "flipX": false,
-            "motion": "sway",
-            "effect": "glow"
-          }
-        ],
-        "soundEffectId": "jajaan"
-      },
-      {
-        "text": "「夜でも行けそう」\nイマシルは目を丸くした",
+        "text": "王さま、お茶をどうぞ。\nゆっくり休んでね。",
         "speaker": {
           "kind": "left"
         },
@@ -77,7 +82,7 @@
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.82,
             "flipX": false,
             "motion": "bounce",
             "effect": "none"
@@ -88,7 +93,7 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 0.9,
+            "scale": 1.18,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -96,18 +101,18 @@
         ]
       },
       {
-        "text": "花ライトメモ",
+        "text": "ありがとう。\nでは、足に\nかけてくれたまえ。",
         "speaker": {
-          "kind": "narration"
+          "kind": "right"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
+            "x": 104,
+            "y": 430,
+            "scale": 0.82,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -116,62 +121,17 @@
             "kind": "actor",
             "actorId": "hanalord",
             "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.792,
+            "x": 286,
+            "y": 430,
+            "scale": 1.18,
             "flipX": false,
-            "motion": "none",
+            "motion": "sway",
             "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "花ライトメモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "大きな花",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "なかまをてらす",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
           }
         ]
       },
       {
-        "text": "花の光で\n帰り道も見えたよ",
+        "text": "足！？\nお茶会って\n足をあらう会だっけ？",
         "speaker": {
           "kind": "left"
         },
@@ -182,9 +142,9 @@
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.82,
             "flipX": false,
-            "motion": "sway",
+            "motion": "twitch",
             "effect": "none"
           },
           {
@@ -193,14 +153,259 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 0.9,
+            "scale": 1.18,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "stunned"
+      },
+      {
+        "text": "この足は、ねっこなのだ。\n水はここから のむのだよ。",
+        "speaker": {
+          "kind": "right"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hanalord",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.18,
+            "flipX": false,
+            "motion": "pulse",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "なるほど！\nじゃあ、お茶のかわりに\n水をくんでくるね。",
+        "speaker": {
+          "kind": "left"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hanalord",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.18,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "足もとに水をそそぐと……\nごく、ごく、ごく。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 130,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hanalord",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.18,
+            "flipX": false,
+            "motion": "pulse",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "tear-drop"
+      },
+      {
+        "text": "マントが しゃん！\n花も ぴかっ！\n王さま、元気いっぱい。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 130,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hanalord",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.18,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "glow"
+          }
+        ],
+        "soundEffectId": "gauge-heal-1"
+      },
+      {
+        "text": "よい水だった。\nおかわりを、たのむ。",
+        "speaker": {
+          "kind": "right"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 130,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hanalord",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.18,
+            "flipX": false,
+            "motion": "none",
             "effect": "glow"
           }
         ]
+      },
+      {
+        "text": "えっ、もうからっぽ？\nコップじゃ足りないよ！",
+        "speaker": {
+          "kind": "left"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 130,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hanalord",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.18,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "stunned"
+      },
+      {
+        "text": "では、つぎのお茶会も\nたのしみにしているぞ。",
+        "speaker": {
+          "kind": "right"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hanalord",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.18,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "つぎのもちものは\nじょうろと 長ぐつ……。\nこれ、お茶会だよね？",
+        "speaker": {
+          "kind": "left"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "hanalord",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.18,
+            "flipX": false,
+            "motion": "none",
+            "effect": "glow"
+          }
+        ],
+        "soundEffectId": "chan-chan-3"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789951321169
   }
 }

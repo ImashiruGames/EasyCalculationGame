@@ -2,73 +2,52 @@
   "version": 1,
   "story": {
     "id": "story-dex-yukiron",
-    "name": "ユキロンのつらら音",
+    "name": "りんりん音楽会",
     "pages": [
       {
-        "text": "こおりの道で\nりんと音がした",
+        "text": "ユキロンの二本のこおり。\n風がふくと、りんと鳴る。",
         "speaker": {
-          "kind": "left"
+          "kind": "narration"
         },
         "placements": [
           {
             "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
             "actorId": "yukiron",
             "side": "right",
-            "x": 286,
+            "x": 195,
             "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "ユキロンは\nこなゆきをふらせて\nいい道を見た",
-        "speaker": {
-          "kind": "right"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "yukiron",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
+            "scale": 1.15,
             "flipX": false,
             "motion": "sway",
             "effect": "glow"
           }
         ],
-        "soundEffectId": "jan"
+        "soundEffectId": "piko"
       },
       {
-        "text": "「音の道しるべだね」\nイマシルは耳をすました",
+        "text": "はねかえる音を聞きわけて\n通りやすい道を見つける。",
         "speaker": {
-          "kind": "left"
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "yukiron",
+            "side": "right",
+            "x": 195,
+            "y": 430,
+            "scale": 1.15,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "どうくつの出口まで\nあんないをおねがい！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
@@ -77,9 +56,9 @@
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
+            "scale": 0.72,
+            "flipX": true,
+            "motion": "none",
             "effect": "none"
           },
           {
@@ -88,7 +67,7 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 1,
+            "scale": 0.94,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -96,7 +75,7 @@
         ]
       },
       {
-        "text": "つららメモ",
+        "text": "ユキロンは、ころころ。\nりんと鳴らして、耳をすます。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,86 +84,11 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "yukiron",
-            "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.88,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "つららメモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "りんと鳴る",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "道を見つける",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "text": "音をたどると\n出口が見えたよ",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "sway",
+            "scale": 0.72,
+            "flipX": true,
+            "motion": "none",
             "effect": "none"
           },
           {
@@ -193,14 +97,346 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 1,
+            "scale": 0.94,
+            "flipX": false,
+            "motion": "slide",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-move"
+      },
+      {
+        "text": "左は、小さく「りん」。\n右は、大きく「りーん」。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.72,
+            "flipX": true,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukiron",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 0.94,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "glow"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "右の道をすすんだ先は\nよく音がひびく、広いへや。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.72,
+            "flipX": true,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": -40,
+              "startY": 0,
+              "speed": 60
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukiron",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 0.94,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": -60,
+              "startY": 0,
+              "speed": 90
+            }
+          }
+        ]
+      },
+      {
+        "text": "あれ、行き止まりだよ？\n出口はどこ？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.72,
+            "flipX": true,
+            "motion": "twitch",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukiron",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 0.94,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "stunned"
+      },
+      {
+        "text": "ところが、ユキロンは\nとてもいいところだと\n大よろこび。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.72,
+            "flipX": true,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukiron",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 0.94,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "[motion:bounce]りん、りん、りりーん♪[motion]",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "yukiron"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.72,
+            "flipX": true,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukiron",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 0.94,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "glow"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "はねかえった音に大まんぞく。\nもう一回！ さらにもう一回！",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.72,
+            "flipX": true,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukiron",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 0.94,
             "flipX": false,
             "motion": "sway",
             "effect": "glow"
           }
         ]
+      },
+      {
+        "text": "いつの間にか、音楽会！\nわたし、帰りたいんだけど！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.72,
+            "flipX": true,
+            "motion": "twitch",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukiron",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 0.94,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "wadaiko-kakatsu"
+      },
+      {
+        "text": "ようやく出口へ出た二人。\n後ろで、小さく「りーん」。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.72,
+            "flipX": true,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukiron",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 0.94,
+            "flipX": false,
+            "motion": "slide",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "ユキロンは、くるっと後ろへ。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.72,
+            "flipX": true,
+            "motion": "twitch",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukiron",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 0.94,
+            "flipX": true,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": 60,
+              "startY": 0,
+              "speed": 140
+            }
+          }
+        ],
+        "soundEffectId": "shoe-brake"
+      },
+      {
+        "text": "[bold]アンコール、してないよ！[bold]",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.72,
+            "flipX": true,
+            "motion": "twitch",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukiron",
+            "side": "right",
+            "x": 225,
+            "y": 430,
+            "scale": 0.94,
+            "flipX": true,
+            "motion": "move",
+            "effect": "glow",
+            "motionMove": {
+              "startX": 61,
+              "startY": 0,
+              "speed": 140
+            }
+          }
+        ],
+        "soundEffectId": "chan-chan-2"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789951487533
   }
 }

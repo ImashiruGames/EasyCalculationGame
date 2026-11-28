@@ -2,12 +2,13 @@
   "version": 1,
   "story": {
     "id": "story-dex-potapon",
-    "name": "ポタポンのぽたぽたジャンプ",
+    "name": "頭の音楽会",
     "pages": [
       {
-        "text": "しずくの音が\nぽた、ぽた、ぽた",
+        "text": "頭のたいこに\n水が入ってる！",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
@@ -16,7 +17,7 @@
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -27,7 +28,7 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 1,
+            "scale": 1.12,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -35,9 +36,10 @@
         ]
       },
       {
-        "text": "ポタポンは\nぽたぽたを聞いて\n高くジャンプ",
+        "text": "ポタ！\n（雨の日は、いい音！）",
         "speaker": {
-          "kind": "right"
+          "kind": "actor",
+          "actorId": "potapon"
         },
         "placements": [
           {
@@ -46,7 +48,7 @@
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -57,46 +59,16 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 1,
+            "scale": 1.12,
             "flipX": false,
             "motion": "bounce",
             "effect": "none"
           }
         ],
-        "soundEffectId": "puyon"
+        "soundEffectId": "wadaiko-kakatsu"
       },
       {
-        "text": "イマシルは\n三つの音で\n手をたたいた",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "potapon",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "ぽたぽたメモ",
+        "text": "ポタポンは、ばちを上げて\nとん、とん、とん。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,86 +77,11 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "potapon",
-            "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.88,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "ぽたぽたメモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "音でとぶ",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "高くジャンプ",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "text": "さいごの音で\nポタポンは水にちゃぽん",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
@@ -193,14 +90,334 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 1,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "wadaiko-dodon"
+      },
+      {
+        "text": "わたしも手をたたくね。\nぱち、ぱち、ぱち。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "potapon",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "はずみで水が、ぽたり。\nその音でポタポンがジャンプ！",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "potapon",
+            "side": "right",
+            "x": 286,
+            "y": 350,
+            "scale": 1.12,
             "flipX": false,
             "motion": "bounce",
             "effect": "none"
           }
+        ],
+        "soundEffectId": "jump"
+      },
+      {
+        "text": "ジャンプで、また水がぽたり。\nポタポン、もう一回ジャンプ！",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "potapon",
+            "side": "right",
+            "x": 286,
+            "y": 325,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "jump"
+      },
+      {
+        "text": "たいこをたたく\nひまがないね！？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "potapon",
+            "side": "right",
+            "x": 286,
+            "y": 350,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "stunned"
+      },
+      {
+        "text": "ポタタタ！\n（音が先に行っちゃう！）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "potapon"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "potapon",
+            "side": "right",
+            "x": 286,
+            "y": 350,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "wadaiko-kakatsu"
+      },
+      {
+        "text": "ばちを止めて、\n小さく、すとんとおりよう。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "potapon",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
         ]
+      },
+      {
+        "text": "ポタポンは、ひざをまげて\nそおっと地めんにおりた。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "potapon",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": 0,
+              "startY": -55,
+              "speed": 45
+            }
+          }
+        ],
+        "soundEffectId": "cute-sit"
+      },
+      {
+        "text": "ポタ。\n（さいごの一音です）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "potapon"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "potapon",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "wadaiko-don"
+      },
+      {
+        "text": "ぽたり。\nぴょーん！",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "potapon",
+            "side": "right",
+            "x": 286,
+            "y": 338,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "jump"
+      },
+      {
+        "text": "やっぱり、さいごは\nジャンプでごあいさつ！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "potapon",
+            "side": "right",
+            "x": 286,
+            "y": 370,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-3"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789969801171
   }
 }

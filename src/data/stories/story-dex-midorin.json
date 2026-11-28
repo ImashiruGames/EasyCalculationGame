@@ -2,21 +2,22 @@
   "version": 1,
   "story": {
     "id": "story-dex-midorin",
-    "name": "ミドリンの足あと",
+    "name": "ウサギもカメも",
     "pages": [
       {
-        "text": "土の上に\nみどりの足あとがならんだ",
+        "text": "長い耳に、黄色いくつ。\nミドリン、かけっこしよう！",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 94,
             "y": 430,
-            "scale": 1,
+            "scale": 0.88,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -25,9 +26,9 @@
             "kind": "actor",
             "actorId": "midorin",
             "side": "right",
-            "x": 286,
+            "x": 282,
             "y": 430,
-            "scale": 1,
+            "scale": 1.05,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -35,18 +36,19 @@
         ]
       },
       {
-        "text": "ミドリンは\nみどりキックで\nぴょんぴょん",
+        "text": "ミドッ！\n（まかせて！）",
         "speaker": {
-          "kind": "right"
+          "kind": "actor",
+          "actorId": "midorin"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 94,
             "y": 430,
-            "scale": 1,
+            "scale": 0.88,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -55,48 +57,18 @@
             "kind": "actor",
             "actorId": "midorin",
             "side": "right",
-            "x": 286,
+            "x": 282,
             "y": 430,
-            "scale": 1,
+            "scale": 1.05,
             "flipX": false,
             "motion": "bounce",
             "effect": "none"
           }
         ],
-        "soundEffectId": "puyon"
+        "soundEffectId": "jump"
       },
       {
-        "text": "「足あとが道になるね」\nイマシルがあとを行く",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "midorin",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "足あとメモ",
+        "text": "大きなくつで、\nぴょんぴょん先へ。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,102 +77,376 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "midorin",
-            "side": "right",
-            "x": 310,
-            "y": 444,
+            "x": 94,
+            "y": 430,
             "scale": 0.88,
             "flipX": false,
             "motion": "none",
             "effect": "none"
           },
           {
-            "kind": "textBox",
+            "kind": "actor",
+            "actorId": "midorin",
             "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
+            "x": 304,
+            "y": 388,
+            "scale": 0.92,
             "flipX": false,
-            "motion": "none",
+            "motion": "move",
             "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "足あとメモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "元気にはねる",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "道をのこす",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
+            "motionMove": {
+              "startX": -42,
+              "startY": 42,
+              "speed": 250
             }
           }
-        ]
+        ],
+        "soundEffectId": "fast-dash"
       },
       {
-        "text": "足あとをたどると\n花の前についた",
+        "text": "はやい！\nまるでウサギだね。",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 94,
             "y": 430,
-            "scale": 1,
+            "scale": 0.88,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
             "kind": "actor",
             "actorId": "midorin",
             "side": "right",
-            "x": 286,
+            "x": 304,
+            "y": 388,
+            "scale": 0.92,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ところが、すぐ先で\nぴたりと止まった。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
             "y": 430,
-            "scale": 1,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorin",
+            "side": "right",
+            "x": 304,
+            "y": 388,
+            "scale": 0.92,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "shoe-brake"
+      },
+      {
+        "text": "ミド……。\n（お昼ねの時間です）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "midorin"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorin",
+            "side": "right",
+            "x": 285,
+            "y": 450,
+            "scale": 0.92,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-sit"
+      },
+      {
+        "text": "えっ、ここで！？\n今、スタートしたばっかり！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorin",
+            "side": "right",
+            "x": 285,
+            "y": 450,
+            "scale": 0.92,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "せなかのこうらに\n足をしまって、すうすう。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorin",
+            "side": "right",
+            "x": 285,
+            "y": 450,
+            "scale": 0.92,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "走る時はウサギで、\n休む時はカメなんだ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorin",
+            "side": "right",
+            "x": 285,
+            "y": 450,
+            "scale": 0.92,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ウサギとカメの\nゆめを見ていたミドリンが、\nぱっと目をさました。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorin",
+            "side": "right",
+            "x": 285,
+            "y": 450,
+            "scale": 0.92,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ミドッ！？\n（カメにぬかれた！？）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "midorin"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorin",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.05,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "stunned"
+      },
+      {
+        "text": "カメもウサギも、\nきみ一ぴきだよ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorin",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.05,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ミド……？\n（じゃあ、一ばん？）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "midorin"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorin",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.05,
             "flipX": false,
             "motion": "bounce",
             "effect": "none"
           }
-        ]
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "うん。\nねてた時間は、一ばん。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorin",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.05,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-1"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789951316258
   }
 }

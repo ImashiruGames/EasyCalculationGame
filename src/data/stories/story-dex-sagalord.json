@@ -2,101 +2,10 @@
   "version": 1,
   "story": {
     "id": "story-dex-sagalord",
-    "name": "サガロードのまっすぐ道",
+    "name": "王さまの小道",
     "pages": [
       {
-        "text": "数の道が\nゆがんで見えた",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "sagalord",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 0.92,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "サガロードは\nのこりラインで\n道をまっすぐにした",
-        "speaker": {
-          "kind": "right"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "sagalord",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 0.92,
-            "flipX": false,
-            "motion": "none",
-            "effect": "glow"
-          }
-        ],
-        "soundEffectId": "transition-1"
-      },
-      {
-        "text": "イマシルは\n「これなら見やすい」って\n前をむいた",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "sagalord",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 0.92,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "道メモ",
+        "text": "青いかんむりのサガロードは、\n数の道をまっすぐにする。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,9 +14,9 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -116,64 +25,20 @@
             "kind": "actor",
             "actorId": "sagalord",
             "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.8096,
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
             "flipX": false,
             "motion": "none",
             "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "道メモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "数の道を直す",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "のこりの線",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
           }
         ]
       },
       {
-        "text": "まっすぐな道で\n答えまで行けた",
+        "text": "石はよし。\n足もとは、歩きやすくなった。",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "sagalord"
         },
         "placements": [
           {
@@ -182,25 +47,364 @@
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
             "kind": "actor",
             "actorId": "sagalord",
             "side": "right",
-            "x": 286,
+            "x": 282,
             "y": 430,
-            "scale": 0.92,
+            "scale": 1.04,
             "flipX": false,
             "motion": "none",
-            "effect": "glow"
+            "effect": "none"
           }
         ]
+      },
+      {
+        "text": "きれいな小道だね。\nいっしょに通ってみよう。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sagalord",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "イマシルは、すいすい。\nサガロードは、ぴたり。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sagalord",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "shoe-brake"
+      },
+      {
+        "text": "……はっぱが、つかえた。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "sagalord"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sagalord",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "道の木と、王のはっぱのふくが\nふわふわ、ふれ合っている。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sagalord",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "木をうごかすより、\n体をよこにしてみたら？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sagalord",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "すり、すり、すり。\nよこをむいて、小さな歩はば。\nそっと、小道を通っていく。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sagalord",
+            "side": "right",
+            "x": 258,
+            "y": 430,
+            "scale": 0.94,
+            "flipX": false,
+            "motion": "slide",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-move"
+      },
+      {
+        "text": "通れた。\nしかし、何かくすぐったいぞ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "sagalord"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sagalord",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "はっぱに、小さな虫が一ぴき。\nいっしょに道を通ってきた。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sagalord",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "はっぱのバスにのったんだね。\nおりるまで、少しまとう。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sagalord",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "では、ここで一休み。\n帰りのバスも、出すとしよう。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "sagalord"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sagalord",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "まっすぐな小道に、\nよこ歩きの王さま。\n虫にだけは、だい人気だった。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "sagalord",
+            "side": "right",
+            "x": 282,
+            "y": 430,
+            "scale": 1.04,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-2"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789969788222
   }
 }

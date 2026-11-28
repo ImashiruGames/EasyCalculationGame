@@ -36,6 +36,18 @@ import { drawGridExpressionGrid } from './gridExpression';
 const CAPTURE_LAYOUT = APP_LAYOUT.captureGame;
 const FORMULA_HORIZONTAL_PADDING = 12;
 const ROOT_RADICAL_CONTENT_OFFSET = 30;
+const KUKU_DIGITS = ['れい', 'いち', 'に', 'さん', 'し', 'ご', 'ろく', 'しち', 'はち', 'く'];
+const KUKU_PREFIXES = [
+  ['いんいち', 'いんに', 'いんさん', 'いんし', 'いんご', 'いんろく', 'いんしち', 'いんはち', 'いんく'],
+  ['にいち', 'ににん', 'にさん', 'にし', 'にご', 'にろく', 'にしち', 'にはち', 'にく'],
+  ['さんいち', 'さんに', 'さざん', 'さんし', 'さんご', 'さぶろく', 'さんしち', 'さんぱ', 'さんく'],
+  ['しいち', 'しに', 'しさん', 'しし', 'しご', 'しろく', 'ししち', 'しは', 'しく'],
+  ['ごいち', 'ごに', 'ごさん', 'ごし', 'ごご', 'ごろく', 'ごしち', 'ごは', 'ごっく'],
+  ['ろくいち', 'ろくに', 'ろくさん', 'ろくし', 'ろくご', 'ろくろく', 'ろくしち', 'ろくは', 'ろっく'],
+  ['しちいち', 'しちに', 'しちさん', 'しちし', 'しちご', 'しちろく', 'しちしち', 'しちは', 'しちく'],
+  ['はちいち', 'はちに', 'はちさん', 'はちし', 'はちご', 'はちろく', 'はちしち', 'はっぱ', 'はっく'],
+  ['くいち', 'くに', 'くさん', 'くし', 'くご', 'くろく', 'くしち', 'くは', 'くく'],
+];
 
 interface AnswerSlotBounds {
   x: number;
@@ -97,6 +109,7 @@ export class CaptureProblemView {
   private remainderAnswerBounds: AnswerSlotBounds | null = null;
   private placeValueDigits: Phaser.GameObjects.Text[] = [];
   private placeValueSlots: AnswerSlotBounds[] = [];
+  private kukuReadingText?: Phaser.GameObjects.Text;
   public gridProblemLayer?: Phaser.GameObjects.Container;
   public gridProblemAnswerText?: Phaser.GameObjects.Text;
 
@@ -124,6 +137,7 @@ export class CaptureProblemView {
     this.problem = problem;
     this.input = input;
     this.clearGridProblemLayer();
+    this.kukuReadingText = undefined;
     this.placeValueDigits = [];
     this.placeValueSlots = [];
     this.answerText.setVisible(true);
@@ -1544,6 +1558,60 @@ export class CaptureProblemView {
       part.text.setX(cursorX);
       cursorX += part.width * scale;
     });
+    this.renderKukuReading(equationY - 46);
+  }
+
+  /** 九九のしきの上に、読み方を出します。 */
+  private renderKukuReading(y: number): void {
+    if (
+      this.problem.operator !== '×'
+      || this.problem.answerSlot !== 'result'
+      || isDecimalProblem(this.problem)
+      || !Number.isInteger(this.problem.left)
+      || !Number.isInteger(this.problem.right)
+      || this.problem.left < 1 || this.problem.left > 9
+      || this.problem.right < 1 || this.problem.right > 9
+      || usesChoiceAnswer(this.problem)
+    ) {
+      return;
+    }
+    this.kukuReadingText = this.scene.add.text(GAME_WIDTH / 2, y, '', {
+      fontFamily: FONT_FAMILY, fontSize: '23px', fontStyle: '900', color: COLORS.ink,
+    }).setOrigin(0.5);
+    this.equationContainer.add(this.kukuReadingText);
+    this.updateKukuReading();
+  }
+
+  /** 入れた数字だけを使い、九九の答えの読み方をかえます。 */
+  private updateKukuReading(): void {
+    if (!this.kukuReadingText) {
+      return;
+    }
+    const prefix = KUKU_PREFIXES[this.problem.left - 1][this.problem.right - 1];
+    const input = this.input.first;
+    let reading = '？？';
+    if (/^\d{1,2}$/.test(input)) {
+      const value = Number(input);
+      if (value < 10) {
+        reading = `が${KUKU_DIGITS[value]}`;
+      } else {
+        const tens = Math.floor(value / 10);
+        const ones = value % 10;
+        reading = `${tens === 1 ? '' : KUKU_DIGITS[tens]}じゅう${ones === 0 ? '' : KUKU_DIGITS[ones]}`;
+      }
+    }
+    this.kukuReadingText.setText(`${prefix}　${reading}`);
+    this.kukuReadingText.setScale(this.getFormulaFitScale(this.kukuReadingText.width));
+  }
+
+  /** まちがえた時、正しい答えとその読み方を出します。 */
+  showCorrectKukuAnswer(): void {
+    if (!this.kukuReadingText) {
+      return;
+    }
+    this.updateAnswerText({ ...this.input, first: String(this.problem.answer) });
+    this.answerText.setColor(COLORS.red);
+    this.kukuReadingText.setColor(COLORS.red);
   }
 
   /** 小数問題の表示用に、指定けた数で整えたあと余分な0を取り除きます。 */
@@ -2177,6 +2245,7 @@ export class CaptureProblemView {
   /** 入力中の文字を答え欄へ反映し、二枠回答や時計表示の見た目も整えます。 */
   updateAnswerText(input: CaptureAnswerDisplayState = this.input): void {
     this.input = input;
+    this.updateKukuReading();
     if (usesPlaceValueAnswer(this.problem)) {
       this.updatePlaceValueAnswer();
       return;

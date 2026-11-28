@@ -888,6 +888,7 @@ export class CaptureGameScene extends Phaser.Scene {
 
     this.feedbackText.setColor(COLORS.red);
     this.setFeedbackMessage(`こたえは ${formatProblemAnswer(this.problem)}`);
+    this.problemView.showCorrectKukuAnswer();
     playWrongAnswerSound();
     this.time.delayedCall(1500, () => this.showNextProblem());
   }
@@ -930,7 +931,9 @@ export class CaptureGameScene extends Phaser.Scene {
     this.correctAnswerCount += 1;
     const speedBonus = getAnswerSpeedBonus(answerElapsedMs);
     const gaugeGain = this.getCorrectGaugeGain(speedBonus.multiplier);
-    this.progress = Math.min(this.monster.goalGauge, this.progress + gaugeGain);
+    this.progress = this.isOrderedKukuStage()
+      ? this.monster.goalGauge * Math.min(9, this.correctAnswerCount) / 9
+      : Math.min(this.monster.goalGauge, this.progress + gaugeGain);
     this.feedbackText.setText('');
     this.showCorrectMark();
     this.updateProgressBar(true);
@@ -1038,6 +1041,11 @@ export class CaptureGameScene extends Phaser.Scene {
   /** 前回と同じ問題を避けながら次の問題を作り、入力欄と表示をリセットします。 */
   private showNextProblem(): void {
     this.problem = createProblemAvoiding(this.stage.problemRule, this.problem);
+    if (this.isOrderedKukuStage()) {
+      const left = this.problem.left;
+      const right = this.correctAnswerCount + 1;
+      this.problem = { kind: 'integer', left, operator: '×', right, result: left * right, answer: left * right, answerSlot: 'result' };
+    }
     this.answerInput = '';
     this.remainderAnswerInput = '';
     this.activeDivisionAnswerPart = 'quotient';
@@ -1076,9 +1084,17 @@ export class CaptureGameScene extends Phaser.Scene {
 
   /** 問題を解く速さとゲージボール効果を合わせて、正解時に増える捕獲ゲージ量を決めます。 */
   private getCorrectGaugeGain(speedMultiplier: number): number {
+    if (this.isOrderedKukuStage()) {
+      return this.monster.goalGauge / 9;
+    }
     this.activategaugeBallIfAvailable();
     const itemMultiplier = this.gaugeBallActive ? 1.25 : 1;
     return getCaptureGaugeGain(this.stage.captureGaugeGain, speedMultiplier, itemMultiplier);
+  }
+
+  /** 九九を一から九までじゅんばんに出すステージかを見ます。 */
+  private isOrderedKukuStage(): boolean {
+    return this.stageId.startsWith('g2-kakezan-') && this.stageId.endsWith('-ordered');
   }
 
   /** ゲージボールは最初の正解時に1つだけ消費し、その捕獲中ずっと効果を出します。 */

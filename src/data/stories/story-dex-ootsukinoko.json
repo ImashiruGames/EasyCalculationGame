@@ -2,21 +2,60 @@
   "version": 1,
   "story": {
     "id": "story-dex-ootsukinoko",
-    "name": "オオツキノコの光のわ",
+    "name": "ぴったりの明かり",
     "pages": [
       {
-        "text": "大きな光のわが\nくるりと回った",
+        "text": "夜の道に、金のわ。\nくるりと回って光った。",
         "speaker": {
-          "kind": "left"
+          "kind": "narration"
         },
         "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 195,
+            "y": 482,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -136,
+                  "y": 27
+                },
+                {
+                  "x": -70,
+                  "y": 5
+                },
+                {
+                  "x": -26,
+                  "y": 24
+                },
+                {
+                  "x": 43,
+                  "y": -14
+                },
+                {
+                  "x": 125,
+                  "y": -30
+                }
+              ],
+              "closed": false,
+              "fillColor": "#fff4b5",
+              "strokeColor": "#d4bf57",
+              "strokeWidth": 9,
+              "labels": []
+            }
+          },
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -27,59 +66,69 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "オオツキノコは\nつきのこパンチで\n道をてらした",
-        "speaker": {
-          "kind": "right"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "ootsukinoko",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
+            "scale": 1.12,
             "flipX": false,
             "motion": "sway",
             "effect": "glow"
           }
         ],
-        "soundEffectId": "jajaan"
+        "soundEffectId": "piko"
       },
       {
-        "text": "イマシルは\n光のわをくぐって\nにっこり",
+        "text": "オオツキノコのかさは\n明かりつきなんだね。",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 195,
+            "y": 482,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -136,
+                  "y": 27
+                },
+                {
+                  "x": -70,
+                  "y": 5
+                },
+                {
+                  "x": -26,
+                  "y": 24
+                },
+                {
+                  "x": 43,
+                  "y": -14
+                },
+                {
+                  "x": 125,
+                  "y": -30
+                }
+              ],
+              "closed": false,
+              "fillColor": "#fff4b5",
+              "strokeColor": "#d4bf57",
+              "strokeWidth": 9,
+              "labels": []
+            }
+          },
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "bounce",
+            "motion": "none",
             "effect": "none"
           },
           {
@@ -88,7 +137,7 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 1,
+            "scale": 1.12,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -96,7 +145,108 @@
         ]
       },
       {
-        "text": "光わメモ",
+        "text": "どこをてらそう？\n足もと？ それとも遠く？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "ootsukinoko"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 195,
+            "y": 482,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -136,
+                  "y": 27
+                },
+                {
+                  "x": -70,
+                  "y": 5
+                },
+                {
+                  "x": -26,
+                  "y": 24
+                },
+                {
+                  "x": 43,
+                  "y": -14
+                },
+                {
+                  "x": 125,
+                  "y": -30
+                }
+              ],
+              "closed": false,
+              "fillColor": "#fff4b5",
+              "strokeColor": "#d4bf57",
+              "strokeWidth": 9,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ootsukinoko",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "この本を読みたいな。\n小さな明かりでいいよ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ootsukinoko",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "金のわが、ぴかーっ！\n道の先まで、まぶしい。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,86 +255,11 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "ootsukinoko",
-            "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.88,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "光わメモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "わを回す",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "道を明るく",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "text": "わの中だけ\n昼みたいに明るかった",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
@@ -193,14 +268,238 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 1,
+            "scale": 1.12,
             "flipX": false,
-            "motion": "sway",
+            "motion": "pulse",
             "effect": "glow"
           }
+        ],
+        "soundEffectId": "jajaan"
+      },
+      {
+        "text": "本だけでいいの！\n山まで読まなくていいの！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ootsukinoko",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "glow"
+          }
+        ],
+        "soundEffectId": "stunned"
+      },
+      {
+        "text": "おっと。かさを少し\nかたむけてみよう。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "ootsukinoko"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ootsukinoko",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
         ]
+      },
+      {
+        "text": "大きなかさが光をかくし、\n本の上だけ、ぽっと明るい。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ootsukinoko",
+            "side": "right",
+            "x": 246,
+            "y": 377,
+            "scale": 0.94,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "ちょうどいい！\n本にやさしい明かりだ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ootsukinoko",
+            "side": "right",
+            "x": 246,
+            "y": 377,
+            "scale": 0.94,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "しばらくすると、\nオオツキノコもよって来た。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ootsukinoko",
+            "side": "right",
+            "x": 246,
+            "y": 409,
+            "scale": 0.94,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": 24,
+              "startY": -22,
+              "speed": 35
+            }
+          }
+        ]
+      },
+      {
+        "text": "それで、その子は\n何を見つけたの？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "ootsukinoko"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ootsukinoko",
+            "side": "right",
+            "x": 246,
+            "y": 409,
+            "scale": 0.94,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "いっしょに読むんだね。\nじゃあ、明かりも\n二人ぶんにしよう。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "ootsukinoko",
+            "side": "right",
+            "x": 246,
+            "y": 408,
+            "scale": 0.94,
+            "flipX": false,
+            "motion": "none",
+            "effect": "glow"
+          }
+        ],
+        "soundEffectId": "gauge-heal-1"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789969801190
   }
 }

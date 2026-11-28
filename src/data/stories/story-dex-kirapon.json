@@ -2,21 +2,22 @@
   "version": 1,
   "story": {
     "id": "story-dex-kirapon",
-    "name": "キラポンの白いいき",
+    "name": "星のためいき",
     "pages": [
       {
-        "text": "ひんやりした空気に\n光のつぶが出た",
+        "text": "キラポンの毛、\n星がくっついてる！",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 98,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -25,9 +26,9 @@
             "kind": "actor",
             "actorId": "kirapon",
             "side": "right",
-            "x": 286,
+            "x": 280,
             "y": 430,
-            "scale": 1,
+            "scale": 1.08,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -35,18 +36,120 @@
         ]
       },
       {
-        "text": "キラポンは\nキラタッチで\nいきをきらきら",
+        "text": "白い毛の中から、\nふうっと小さないき。\n光のつぶが、ふわり。",
         "speaker": {
-          "kind": "right"
+          "kind": "narration"
         },
         "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 264,
+            "y": 300,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 0,
+                  "y": -12
+                },
+                {
+                  "x": 4,
+                  "y": -4
+                },
+                {
+                  "x": 12,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 0,
+                  "y": 12
+                },
+                {
+                  "x": -4,
+                  "y": 4
+                },
+                {
+                  "x": -12,
+                  "y": 0
+                },
+                {
+                  "x": -4,
+                  "y": -4
+                }
+              ],
+              "closed": true,
+              "fillColor": "#fff3a1",
+              "strokeColor": "#fff3a1",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 312,
+            "y": 274,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 0,
+                  "y": -12
+                },
+                {
+                  "x": 4,
+                  "y": -4
+                },
+                {
+                  "x": 12,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 0,
+                  "y": 12
+                },
+                {
+                  "x": -4,
+                  "y": 4
+                },
+                {
+                  "x": -12,
+                  "y": 0
+                },
+                {
+                  "x": -4,
+                  "y": -4
+                }
+              ],
+              "closed": true,
+              "fillColor": "#fff3a1",
+              "strokeColor": "#fff3a1",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 98,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -55,40 +158,41 @@
             "kind": "actor",
             "actorId": "kirapon",
             "side": "right",
-            "x": 286,
+            "x": 280,
             "y": 430,
-            "scale": 1,
+            "scale": 1.08,
             "flipX": false,
-            "motion": "sway",
-            "effect": "glow"
+            "motion": "pulse",
+            "effect": "none"
           }
         ],
-        "soundEffectId": "jan"
+        "soundEffectId": "puyon"
       },
       {
-        "text": "イマシルは\n手のひらで\n光をそっと見た",
+        "text": "キラ～。\n（ねる前に出すんだよ）",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "kirapon"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 98,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "bounce",
+            "motion": "none",
             "effect": "none"
           },
           {
             "kind": "actor",
             "actorId": "kirapon",
             "side": "right",
-            "x": 286,
+            "x": 280,
             "y": 430,
-            "scale": 1,
+            "scale": 1.08,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -96,7 +200,38 @@
         ]
       },
       {
-        "text": "いきメモ",
+        "text": "星の下でねるの？\nいいゆめが見られそう。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kirapon",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "キラポンは目をつむった。\nけれど、すぐに目をあけた。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,9 +240,9 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -116,91 +251,439 @@
             "kind": "actor",
             "actorId": "kirapon",
             "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.88,
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
             "flipX": false,
-            "motion": "none",
+            "motion": "twitch",
             "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "いきメモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "光のつぶ",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "ひんやり",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
           }
         ]
       },
       {
-        "text": "つぶは星みたいに\n空へ行ったよ",
+        "text": "キラ？\n（今の星、何こ？）",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "kirapon"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 98,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
             "kind": "actor",
             "actorId": "kirapon",
             "side": "right",
-            "x": 286,
+            "x": 280,
             "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "question-1"
+      },
+      {
+        "text": "五こかな。\n……あ、もう一こ出た。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 246,
+            "y": 291,
             "scale": 1,
             "flipX": false,
-            "motion": "sway",
-            "effect": "glow"
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 0,
+                  "y": -12
+                },
+                {
+                  "x": 4,
+                  "y": -4
+                },
+                {
+                  "x": 12,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 0,
+                  "y": 12
+                },
+                {
+                  "x": -4,
+                  "y": 4
+                },
+                {
+                  "x": -12,
+                  "y": 0
+                },
+                {
+                  "x": -4,
+                  "y": -4
+                }
+              ],
+              "closed": true,
+              "fillColor": "#fff3a1",
+              "strokeColor": "#fff3a1",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 289,
+            "y": 247,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 0,
+                  "y": -12
+                },
+                {
+                  "x": 4,
+                  "y": -4
+                },
+                {
+                  "x": 12,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 0,
+                  "y": 12
+                },
+                {
+                  "x": -4,
+                  "y": 4
+                },
+                {
+                  "x": -12,
+                  "y": 0
+                },
+                {
+                  "x": -4,
+                  "y": -4
+                }
+              ],
+              "closed": true,
+              "fillColor": "#fff3a1",
+              "strokeColor": "#fff3a1",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 332,
+            "y": 298,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 0,
+                  "y": -12
+                },
+                {
+                  "x": 4,
+                  "y": -4
+                },
+                {
+                  "x": 12,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 0,
+                  "y": 12
+                },
+                {
+                  "x": -4,
+                  "y": 4
+                },
+                {
+                  "x": -12,
+                  "y": 0
+                },
+                {
+                  "x": -4,
+                  "y": -4
+                }
+              ],
+              "closed": true,
+              "fillColor": "#fff3a1",
+              "strokeColor": "#fff3a1",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kirapon",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
           }
         ]
+      },
+      {
+        "text": "数えるたびに、ふうっ。\nふうっとするたび、星一こ。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kirapon",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "pulse",
+            "effect": "glow"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "キラキラ……。\n（数えおわらない……）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "kirapon"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kirapon",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "星を数えるのはやめて、\nわたしのお話を聞こう。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kirapon",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "「ある日、星が一こ……」\nそこまで話すと、\nキラポンは、すやすや。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kirapon",
+            "side": "right",
+            "x": 280,
+            "y": 451,
+            "scale": 1.02,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-sit"
+      },
+      {
+        "text": "まだ、はじまったばかり！\n……ねいきの星も、\n数えないでおこうっと。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 279,
+            "y": 312,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 0,
+                  "y": -12
+                },
+                {
+                  "x": 4,
+                  "y": -4
+                },
+                {
+                  "x": 12,
+                  "y": 0
+                },
+                {
+                  "x": 4,
+                  "y": 4
+                },
+                {
+                  "x": 0,
+                  "y": 12
+                },
+                {
+                  "x": -4,
+                  "y": 4
+                },
+                {
+                  "x": -12,
+                  "y": 0
+                },
+                {
+                  "x": -4,
+                  "y": -4
+                }
+              ],
+              "closed": true,
+              "fillColor": "#fff3a1",
+              "strokeColor": "#fff3a1",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 98,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kirapon",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-2"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789969745176
   }
 }

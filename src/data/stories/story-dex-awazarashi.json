@@ -2,21 +2,56 @@
   "version": 1,
   "story": {
     "id": "story-dex-awazarashi",
-    "name": "アワザラシの小川わたり",
+    "name": "あわのわたり方",
     "pages": [
       {
-        "text": "小川の上に\nあわが一つずつならんだ",
+        "text": "小川の前で、\nアワザラシがひれをふる。",
         "speaker": {
-          "kind": "left"
+          "kind": "narration"
         },
         "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 195,
+            "y": 463,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -170,
+                  "y": -18
+                },
+                {
+                  "x": 170,
+                  "y": -4
+                },
+                {
+                  "x": 170,
+                  "y": 26
+                },
+                {
+                  "x": -170,
+                  "y": 13
+                }
+              ],
+              "closed": true,
+              "fillColor": "#c6edff",
+              "strokeColor": "#8dcbe3",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -27,7 +62,140 @@
             "side": "right",
             "x": 286,
             "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "きゅっ！\n（あわの道へどうぞ！）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "awazarashi"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 195,
+            "y": 463,
             "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -170,
+                  "y": -18
+                },
+                {
+                  "x": 170,
+                  "y": -4
+                },
+                {
+                  "x": 170,
+                  "y": 26
+                },
+                {
+                  "x": -170,
+                  "y": 13
+                }
+              ],
+              "closed": true,
+              "fillColor": "#c6edff",
+              "strokeColor": "#8dcbe3",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awazarashi",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "あわの上を歩くの？\nわたしでも、だいじょうぶ？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 195,
+            "y": 463,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -170,
+                  "y": -18
+                },
+                {
+                  "x": 170,
+                  "y": -4
+                },
+                {
+                  "x": 170,
+                  "y": 26
+                },
+                {
+                  "x": -170,
+                  "y": 13
+                }
+              ],
+              "closed": true,
+              "fillColor": "#c6edff",
+              "strokeColor": "#8dcbe3",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awazarashi",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -35,21 +203,195 @@
         ]
       },
       {
-        "text": "アワザラシは\nあわタッチで\nあわの道を作った",
+        "text": "大きなあわをつないで、\nひれで、ぽんぽん。",
         "speaker": {
-          "kind": "right"
+          "kind": "narration"
         },
         "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 195,
+            "y": 463,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -170,
+                  "y": -18
+                },
+                {
+                  "x": 170,
+                  "y": -4
+                },
+                {
+                  "x": 170,
+                  "y": 26
+                },
+                {
+                  "x": -170,
+                  "y": 13
+                }
+              ],
+              "closed": true,
+              "fillColor": "#c6edff",
+              "strokeColor": "#8dcbe3",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 96,
+            "y": 430,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awazarashi",
+            "side": "right",
+            "x": 246,
+            "y": 430,
+            "scale": 1,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "puyon"
+      },
+      {
+        "text": "きゅきゅ。\n（やわらかさ、よし）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "awazarashi"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 195,
+            "y": 463,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -170,
+                  "y": -18
+                },
+                {
+                  "x": 170,
+                  "y": -4
+                },
+                {
+                  "x": 170,
+                  "y": 26
+                },
+                {
+                  "x": -170,
+                  "y": 13
+                }
+              ],
+              "closed": true,
+              "fillColor": "#c6edff",
+              "strokeColor": "#8dcbe3",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awazarashi",
+            "side": "right",
+            "x": 246,
             "y": 430,
             "scale": 1,
             "flipX": false,
             "motion": "none",
             "effect": "none"
+          }
+        ],
+        "soundEffectId": "switch-press"
+      },
+      {
+        "text": "ちゃんとしらべてる。\nじゃあ、一歩……。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 195,
+            "y": 463,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -170,
+                  "y": -18
+                },
+                {
+                  "x": 170,
+                  "y": -4
+                },
+                {
+                  "x": 170,
+                  "y": 26
+                },
+                {
+                  "x": -170,
+                  "y": 13
+                }
+              ],
+              "closed": true,
+              "fillColor": "#c6edff",
+              "strokeColor": "#8dcbe3",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": -53,
+              "startY": 0,
+              "speed": 55
+            }
           },
           {
             "kind": "actor",
@@ -59,25 +401,60 @@
             "y": 430,
             "scale": 1,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           }
         ],
-        "soundEffectId": "puyon"
+        "soundEffectId": "cute-footstep"
       },
       {
-        "text": "イマシルは\nあわを足場に\nそろりそろり",
+        "text": "ぽよん。\n体がふわっとはねた！",
         "speaker": {
-          "kind": "left"
+          "kind": "narration"
         },
         "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 195,
+            "y": 463,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -170,
+                  "y": -18
+                },
+                {
+                  "x": 170,
+                  "y": -4
+                },
+                {
+                  "x": 170,
+                  "y": 26
+                },
+                {
+                  "x": -170,
+                  "y": 13
+                }
+              ],
+              "closed": true,
+              "fillColor": "#c6edff",
+              "strokeColor": "#8dcbe3",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
+            "x": 96,
+            "y": 360,
+            "scale": 0.62,
             "flipX": false,
             "motion": "bounce",
             "effect": "none"
@@ -93,21 +470,124 @@
             "motion": "none",
             "effect": "none"
           }
-        ]
+        ],
+        "soundEffectId": "jump"
       },
       {
-        "text": "小川メモ",
+        "text": "道というより、\nトランポリンだー！",
         "speaker": {
-          "kind": "narration"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 195,
+            "y": 463,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -170,
+                  "y": -18
+                },
+                {
+                  "x": 170,
+                  "y": -4
+                },
+                {
+                  "x": 170,
+                  "y": 26
+                },
+                {
+                  "x": -170,
+                  "y": 13
+                }
+              ],
+              "closed": true,
+              "fillColor": "#c6edff",
+              "strokeColor": "#8dcbe3",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
+            "x": 96,
+            "y": 356,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awazarashi",
+            "side": "right",
+            "x": 303,
+            "y": 430,
+            "scale": 0.85,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "きゅう！\n（ひざをゆるめて！）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "awazarashi"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 195,
+            "y": 463,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -170,
+                  "y": -18
+                },
+                {
+                  "x": 170,
+                  "y": -4
+                },
+                {
+                  "x": 170,
+                  "y": 26
+                },
+                {
+                  "x": -170,
+                  "y": 13
+                }
+              ],
+              "closed": true,
+              "fillColor": "#c6edff",
+              "strokeColor": "#8dcbe3",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 391,
+            "scale": 0.62,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -116,75 +596,248 @@
             "kind": "actor",
             "actorId": "awazarashi",
             "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.88,
+            "x": 303,
+            "y": 430,
+            "scale": 0.85,
             "flipX": false,
-            "motion": "none",
+            "motion": "twitch",
             "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "小川メモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "あわをつなぐ",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "水をわたる",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
           }
         ]
       },
       {
-        "text": "さいごのあわで\n二人は手を上げた",
+        "text": "ぽよ、ぽよ、すとん。\nむこうがわに、とうちゃく。",
         "speaker": {
-          "kind": "left"
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 195,
+            "y": 463,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": -170,
+                  "y": -18
+                },
+                {
+                  "x": 170,
+                  "y": -4
+                },
+                {
+                  "x": 170,
+                  "y": 26
+                },
+                {
+                  "x": -170,
+                  "y": 13
+                }
+              ],
+              "closed": true,
+              "fillColor": "#c6edff",
+              "strokeColor": "#8dcbe3",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": -59,
+              "startY": -39,
+              "speed": 80
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "awazarashi",
+            "side": "right",
+            "x": 308,
+            "y": 430,
+            "scale": 0.76,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-sit"
+      },
+      {
+        "text": "ありがとう。こんどは\nゆっくり帰りたいな。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 96,
+            "y": 430,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awazarashi",
+            "side": "right",
+            "x": 287,
             "y": 430,
             "scale": 1,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "きゅ！\n（帰りは大きなあわで！）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "awazarashi"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 286,
+            "y": 410,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 94,
+                  "y": 0
+                },
+                {
+                  "x": 90.79702767117242,
+                  "y": 37.01112344966047
+                },
+                {
+                  "x": 81.40638795573724,
+                  "y": 71.49999999999999
+                },
+                {
+                  "x": 66.46803743153548,
+                  "y": 101.11626970967629
+                },
+                {
+                  "x": 47.00000000000001,
+                  "y": 123.84163274117472
+                },
+                {
+                  "x": 24.32899023963695,
+                  "y": 138.12739315933678
+                },
+                {
+                  "x": 5.75583995599256e-15,
+                  "y": 143
+                },
+                {
+                  "x": -24.32899023963694,
+                  "y": 138.12739315933678
+                },
+                {
+                  "x": -46.99999999999998,
+                  "y": 123.84163274117473
+                },
+                {
+                  "x": -66.46803743153546,
+                  "y": 101.1162697096763
+                },
+                {
+                  "x": -81.40638795573724,
+                  "y": 71.49999999999999
+                },
+                {
+                  "x": -90.79702767117242,
+                  "y": 37.0111234496605
+                },
+                {
+                  "x": -94,
+                  "y": 1.751244922780715e-14
+                },
+                {
+                  "x": -90.79702767117242,
+                  "y": -37.011123449660474
+                },
+                {
+                  "x": -81.40638795573724,
+                  "y": -71.49999999999996
+                },
+                {
+                  "x": -66.4680374315355,
+                  "y": -101.11626970967625
+                },
+                {
+                  "x": -47.00000000000004,
+                  "y": -123.8416327411747
+                },
+                {
+                  "x": -24.32899023963694,
+                  "y": -138.12739315933678
+                },
+                {
+                  "x": -1.7267519867977678e-14,
+                  "y": -143
+                },
+                {
+                  "x": 24.32899023963691,
+                  "y": -138.12739315933678
+                },
+                {
+                  "x": 47.00000000000001,
+                  "y": -123.84163274117472
+                },
+                {
+                  "x": 66.46803743153545,
+                  "y": -101.11626970967632
+                },
+                {
+                  "x": 81.4063879557372,
+                  "y": -71.50000000000006
+                },
+                {
+                  "x": 90.7970276711724,
+                  "y": -37.01112344966059
+                }
+              ],
+              "closed": true,
+              "fillColor": "#e6fbff",
+              "strokeColor": "#7cd4e5",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
             "effect": "none"
           },
           {
@@ -193,14 +846,162 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 1,
+            "scale": 1.12,
             "flipX": false,
-            "motion": "sway",
+            "motion": "bounce",
             "effect": "none"
           }
-        ]
+        ],
+        "soundEffectId": "puyon"
+      },
+      {
+        "text": "今、ひざを休めたいの！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 286,
+            "y": 410,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 94,
+                  "y": 0
+                },
+                {
+                  "x": 90.79702767117242,
+                  "y": 37.01112344966047
+                },
+                {
+                  "x": 81.40638795573724,
+                  "y": 71.49999999999999
+                },
+                {
+                  "x": 66.46803743153548,
+                  "y": 101.11626970967629
+                },
+                {
+                  "x": 47.00000000000001,
+                  "y": 123.84163274117472
+                },
+                {
+                  "x": 24.32899023963695,
+                  "y": 138.12739315933678
+                },
+                {
+                  "x": 5.75583995599256e-15,
+                  "y": 143
+                },
+                {
+                  "x": -24.32899023963694,
+                  "y": 138.12739315933678
+                },
+                {
+                  "x": -46.99999999999998,
+                  "y": 123.84163274117473
+                },
+                {
+                  "x": -66.46803743153546,
+                  "y": 101.1162697096763
+                },
+                {
+                  "x": -81.40638795573724,
+                  "y": 71.49999999999999
+                },
+                {
+                  "x": -90.79702767117242,
+                  "y": 37.0111234496605
+                },
+                {
+                  "x": -94,
+                  "y": 1.751244922780715e-14
+                },
+                {
+                  "x": -90.79702767117242,
+                  "y": -37.011123449660474
+                },
+                {
+                  "x": -81.40638795573724,
+                  "y": -71.49999999999996
+                },
+                {
+                  "x": -66.4680374315355,
+                  "y": -101.11626970967625
+                },
+                {
+                  "x": -47.00000000000004,
+                  "y": -123.8416327411747
+                },
+                {
+                  "x": -24.32899023963694,
+                  "y": -138.12739315933678
+                },
+                {
+                  "x": -1.7267519867977678e-14,
+                  "y": -143
+                },
+                {
+                  "x": 24.32899023963691,
+                  "y": -138.12739315933678
+                },
+                {
+                  "x": 47.00000000000001,
+                  "y": -123.84163274117472
+                },
+                {
+                  "x": 66.46803743153545,
+                  "y": -101.11626970967632
+                },
+                {
+                  "x": 81.4063879557372,
+                  "y": -71.50000000000006
+                },
+                {
+                  "x": 90.7970276711724,
+                  "y": -37.01112344966059
+                }
+              ],
+              "closed": true,
+              "fillColor": "#e6fbff",
+              "strokeColor": "#7cd4e5",
+              "strokeWidth": 3,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awazarashi",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-2"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789969801139
   }
 }

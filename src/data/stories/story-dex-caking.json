@@ -1,0 +1,379 @@
+{
+  "version": 1,
+  "story": {
+    "id": "story-dex-caking",
+    "name": "王さま、聞こえる？",
+    "pages": [
+      {
+        "text": "いちばん大きくそだつと、\nおかしの国の王さまになる。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 96,
+            "y": 430,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "caking",
+            "side": "right",
+            "x": 280,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "今日のケーキングも、りっぱ。\nかんむりの顔は、ずっと上だ。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 82,
+            "y": 430,
+            "scale": 0.75,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "caking",
+            "side": "right",
+            "x": 266,
+            "y": 393,
+            "scale": 1.35,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "jajaan"
+      },
+      {
+        "text": "みんなの話を聞こう。\n何か、こまったことはあるか？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "caking"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 82,
+            "y": 430,
+            "scale": 0.75,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "caking",
+            "side": "right",
+            "x": 266,
+            "y": 393,
+            "scale": 1.35,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "足もとで、小さいケーキの子が\n「いちごが、ほしいです」。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 82,
+            "y": 430,
+            "scale": 0.75,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "caking",
+            "side": "right",
+            "x": 266,
+            "y": 393,
+            "scale": 1.35,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "いちごの星？\n空まで行きたいのか？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "caking"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 82,
+            "y": 430,
+            "scale": 0.75,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "caking",
+            "side": "right",
+            "x": 266,
+            "y": 393,
+            "scale": 1.35,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "いちご！\n赤くて、あまいほう！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 82,
+            "y": 430,
+            "scale": 0.75,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "caking",
+            "side": "right",
+            "x": 266,
+            "y": 393,
+            "scale": 1.35,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "赤くて、あまい星……。\nそれは見つけてやりたいな。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "caking"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 82,
+            "y": 430,
+            "scale": 0.75,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "caking",
+            "side": "right",
+            "x": 266,
+            "y": 393,
+            "scale": 1.35,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "王さま、まず近くで\nお話を聞こう。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 82,
+            "y": 430,
+            "scale": 0.75,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "caking",
+            "side": "right",
+            "x": 266,
+            "y": 393,
+            "scale": 1.35,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "小さな子を、台の上へ。\nかんむりと同じ高さになった。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 82,
+            "y": 430,
+            "scale": 0.75,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "caking",
+            "side": "right",
+            "x": 266,
+            "y": 393,
+            "scale": 1.35,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ああ、いちごか！\nもちろん、分けてあげよう。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "caking"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 82,
+            "y": 430,
+            "scale": 0.75,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "caking",
+            "side": "right",
+            "x": 266,
+            "y": 393,
+            "scale": 1.35,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "それから、王さまの前には\n小さい台がいつもある。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 82,
+            "y": 430,
+            "scale": 0.75,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "caking",
+            "side": "right",
+            "x": 266,
+            "y": 393,
+            "scale": 1.35,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "大きな王さまの会ぎは、\n小さな台があってこそだね。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 82,
+            "y": 430,
+            "scale": 0.75,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "caking",
+            "side": "right",
+            "x": 266,
+            "y": 393,
+            "scale": 1.35,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "gauge-heal-1"
+      }
+    ],
+    "updatedAt": 1789954505944
+  }
+}

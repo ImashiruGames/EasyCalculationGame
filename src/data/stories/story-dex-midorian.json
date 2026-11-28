@@ -2,21 +2,22 @@
   "version": 1,
   "story": {
     "id": "story-dex-midorian",
-    "name": "ミドリアンのジャンプ花",
+    "name": "風まかせの名人",
     "pages": [
       {
-        "text": "空にむかって\nはっぱがふわり",
+        "text": "大きなはっぱ！\nミドリアン、空をとべるの？",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 94,
             "y": 430,
-            "scale": 1,
+            "scale": 0.88,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -25,9 +26,9 @@
             "kind": "actor",
             "actorId": "midorian",
             "side": "right",
-            "x": 286,
+            "x": 275,
             "y": 430,
-            "scale": 1,
+            "scale": 1.08,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -35,18 +36,19 @@
         ]
       },
       {
-        "text": "ミドリアンは\nみどりキックで\n高くジャンプ",
+        "text": "ミド。\n（まず、風を読みます）",
         "speaker": {
-          "kind": "right"
+          "kind": "actor",
+          "actorId": "midorian"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 94,
             "y": 430,
-            "scale": 1,
+            "scale": 0.88,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -55,48 +57,17 @@
             "kind": "actor",
             "actorId": "midorian",
             "side": "right",
-            "x": 286,
+            "x": 275,
             "y": 430,
-            "scale": 1,
+            "scale": 1.08,
             "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          }
-        ],
-        "soundEffectId": "level-up"
-      },
-      {
-        "text": "イマシルは\nおちてくるはっぱを\n手でうけた",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "midorian",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
+            "motion": "twitch",
             "effect": "none"
           }
         ]
       },
       {
-        "text": "ジャンプメモ",
+        "text": "長い耳で風を見つけ、\n大きなくつで、じめんをけった。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,102 +76,380 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "midorian",
-            "side": "right",
-            "x": 310,
-            "y": 444,
+            "x": 94,
+            "y": 430,
             "scale": 0.88,
             "flipX": false,
             "motion": "none",
             "effect": "none"
           },
           {
-            "kind": "textBox",
+            "kind": "actor",
+            "actorId": "midorian",
             "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
+            "x": 275,
+            "y": 320,
+            "scale": 1.08,
             "flipX": false,
-            "motion": "none",
+            "motion": "move",
             "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "ジャンプメモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "高くとぶ",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "はっぱがまう",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
+            "motionMove": {
+              "startX": 0,
+              "startY": 110,
+              "speed": 230
             }
           }
-        ]
+        ],
+        "soundEffectId": "jump"
       },
       {
-        "text": "手の中のはっぱは\n小さな地図みたい",
+        "text": "ミドーッ！",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "midorian"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 94,
             "y": 430,
-            "scale": 1,
+            "scale": 0.88,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
             "kind": "actor",
             "actorId": "midorian",
             "side": "right",
-            "x": 286,
+            "x": 255,
+            "y": 250,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "うわあ！ はっぱを広げて、\n空をすべってる！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
             "y": 430,
-            "scale": 1,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorian",
+            "side": "right",
+            "x": 255,
+            "y": 250,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "はっぱについた草のたねが、\n風にのって、遠くへとんだ。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorian",
+            "side": "right",
+            "x": 255,
+            "y": 250,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "gauge-heal-1"
+      },
+      {
+        "text": "空からたねをまくんだね。\nかっこいい！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorian",
+            "side": "right",
+            "x": 255,
+            "y": 250,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "しばらくして。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorian",
+            "side": "right",
+            "x": 255,
+            "y": 250,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ミド……。\n（風が やみません）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "midorian"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorian",
+            "side": "right",
+            "x": 255,
+            "y": 250,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "……さっきから、ずっと\n同じところにうかんでるね。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorian",
+            "side": "right",
+            "x": 255,
+            "y": 250,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "stunned"
+      },
+      {
+        "text": "ミド！\n（おりる時だけ 手をかして！）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "midorian"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorian",
+            "side": "right",
+            "x": 255,
+            "y": 300,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "くつをそっと引っぱると、\nミドリアンはじめんにおりた。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorian",
+            "side": "right",
+            "x": 242,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": 13,
+              "startY": -130,
+              "speed": 130
+            }
+          }
+        ],
+        "soundEffectId": "cute-sit"
+      },
+      {
+        "text": "空をとぶ名人にも、\n地上のかかりがいるんだね。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorian",
+            "side": "right",
+            "x": 260,
+            "y": 430,
+            "scale": 1.08,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "明日からは、ひもを……\nって、それじゃたこあげだ！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "midorian",
+            "side": "right",
+            "x": 260,
+            "y": 430,
+            "scale": 1.08,
             "flipX": false,
             "motion": "bounce",
             "effect": "none"
           }
-        ]
+        ],
+        "soundEffectId": "chan-chan-3"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789951316259
   }
 }

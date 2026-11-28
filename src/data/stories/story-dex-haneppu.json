@@ -2,21 +2,22 @@
   "version": 1,
   "story": {
     "id": "story-dex-haneppu",
-    "name": "ハネップと風読み",
+    "name": "三歩でただいま",
     "pages": [
       {
-        "text": "草が右へなびいて\nハネップの耳も右をむいた",
+        "text": "ハネップの長い耳は、\n風の音をひろうんだ。",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 94,
             "y": 430,
-            "scale": 1,
+            "scale": 0.88,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -25,28 +26,29 @@
             "kind": "actor",
             "actorId": "haneppu",
             "side": "right",
-            "x": 286,
+            "x": 282,
             "y": 430,
-            "scale": 1,
+            "scale": 1.05,
             "flipX": false,
-            "motion": "none",
+            "motion": "twitch",
             "effect": "none"
           }
         ]
       },
       {
-        "text": "ハネップは\n風を読んで\nはねキック！",
+        "text": "ハネッ！\n（今日は森まであんない！）",
         "speaker": {
-          "kind": "right"
+          "kind": "actor",
+          "actorId": "haneppu"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 94,
             "y": 430,
-            "scale": 1,
+            "scale": 0.88,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -55,40 +57,41 @@
             "kind": "actor",
             "actorId": "haneppu",
             "side": "right",
-            "x": 286,
+            "x": 282,
             "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "sway",
-            "effect": "none"
-          }
-        ],
-        "soundEffectId": "transition-1"
-      },
-      {
-        "text": "「風の先生みたい」\nイマシルは耳をまねした",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
+            "scale": 1.05,
             "flipX": false,
             "motion": "bounce",
             "effect": "none"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "たのもしい！\nじゃあ、ついていくね。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
           },
           {
             "kind": "actor",
             "actorId": "haneppu",
             "side": "right",
-            "x": 286,
+            "x": 282,
             "y": 430,
-            "scale": 1,
+            "scale": 1.05,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -96,7 +99,7 @@
         ]
       },
       {
-        "text": "耳メモ",
+        "text": "右の耳が、ぴくっ。\n風にのって、ダッシュ！",
         "speaker": {
           "kind": "narration"
         },
@@ -105,84 +108,217 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "haneppu",
-            "side": "right",
-            "x": 310,
-            "y": 444,
+            "x": 94,
+            "y": 430,
             "scale": 0.88,
             "flipX": false,
             "motion": "none",
             "effect": "none"
           },
           {
-            "kind": "textBox",
+            "kind": "actor",
+            "actorId": "haneppu",
             "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
+            "x": 309,
+            "y": 375,
+            "scale": 0.82,
             "flipX": false,
-            "motion": "none",
+            "motion": "move",
             "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "耳メモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "長い耳",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "風を読む",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
+            "motionMove": {
+              "startX": -68,
+              "startY": 55,
+              "speed": 320
             }
           }
-        ]
+        ],
+        "soundEffectId": "fast-dash"
       },
       {
-        "text": "風といっしょに\n草の道をぬけたよ",
+        "text": "三歩後。",
         "speaker": {
-          "kind": "left"
+          "kind": "narration"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 94,
             "y": 430,
-            "scale": 1,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "haneppu",
+            "side": "right",
+            "x": 309,
+            "y": 375,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ハネ？\n（ちゃんと いる？）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "haneppu"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "haneppu",
+            "side": "right",
+            "x": 231,
+            "y": 430,
+            "scale": 1.05,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": 78,
+              "startY": -55,
+              "speed": 320
+            }
+          }
+        ],
+        "soundEffectId": "cute-footstep"
+      },
+      {
+        "text": "いるよ。\nまだ三歩しか歩いてないよ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "haneppu",
+            "side": "right",
+            "x": 231,
+            "y": 430,
+            "scale": 1.05,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "もう一回、ダッシュ！",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "haneppu",
+            "side": "right",
+            "x": 309,
+            "y": 375,
+            "scale": 0.82,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": -78,
+              "startY": 55,
+              "speed": 320
+            }
+          }
+        ],
+        "soundEffectId": "fast-dash"
+      },
+      {
+        "text": "ハネッ！？\n（さみしくない！？）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "haneppu"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "haneppu",
+            "side": "right",
+            "x": 231,
+            "y": 430,
+            "scale": 1.05,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": 78,
+              "startY": -55,
+              "speed": 360
+            }
+          }
+        ],
+        "soundEffectId": "shoe-brake"
+      },
+      {
+        "text": "さみしいの、そっちでしょ。\nいっしょに歩こっか。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
             "flipX": false,
             "motion": "sway",
             "effect": "none"
@@ -191,16 +327,110 @@
             "kind": "actor",
             "actorId": "haneppu",
             "side": "right",
-            "x": 286,
+            "x": 231,
             "y": 430,
-            "scale": 1,
+            "scale": 1.05,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           }
         ]
+      },
+      {
+        "text": "ハネ～♪",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "haneppu"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "haneppu",
+            "side": "right",
+            "x": 231,
+            "y": 430,
+            "scale": 1.05,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-move"
+      },
+      {
+        "text": "長い耳は、ずっと\nイマシルのほうをむいている。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "haneppu",
+            "side": "right",
+            "x": 231,
+            "y": 430,
+            "scale": 1.05,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "風より、わたしの足音だね。\n……あんないする人、\n入れかわってない？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "haneppu",
+            "side": "right",
+            "x": 231,
+            "y": 430,
+            "scale": 1.05,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-1"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789951316234
   }
 }

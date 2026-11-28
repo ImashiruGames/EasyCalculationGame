@@ -2,84 +2,73 @@
   "version": 1,
   "story": {
     "id": "story-dex-yukigran",
-    "name": "ユキグランのこおりランプ",
+    "name": "こわいのはだれ",
     "pages": [
       {
-        "text": "どうくつの中で\n大きなこおりが光った",
+        "text": "ユキグランの大きなこおり。\n月の光を、きらきらかえす。",
         "speaker": {
-          "kind": "left"
+          "kind": "narration"
         },
         "placements": [
           {
             "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
             "actorId": "yukigran",
             "side": "right",
-            "x": 286,
+            "x": 195,
             "y": 430,
-            "scale": 0.9,
+            "scale": 1.35,
             "flipX": false,
             "motion": "none",
-            "effect": "none"
+            "effect": "glow"
           }
         ]
       },
       {
-        "text": "ユキグランは\nアイスころがりで\n道を明るくした",
+        "text": "その光で、どうくつの中も\n明るくなるんだ。",
         "speaker": {
-          "kind": "right"
+          "kind": "narration"
         },
         "placements": [
           {
             "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
             "actorId": "yukigran",
             "side": "right",
-            "x": 286,
+            "x": 195,
             "y": 430,
-            "scale": 0.9,
+            "scale": 1.35,
             "flipX": false,
             "motion": "sway",
             "effect": "glow"
           }
-        ],
-        "soundEffectId": "jajaan"
+        ]
       },
       {
-        "text": "イマシルは\n「大きなランプだ」って\n見上げた",
+        "text": "今日は、小さなユキポンを\n家までおくってくれるよ。",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 86,
             "y": 430,
-            "scale": 1,
+            "scale": 0.66,
+            "flipX": true,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukipon",
+            "side": "left",
+            "x": 178,
+            "y": 471,
+            "scale": 0.43,
             "flipX": false,
-            "motion": "bounce",
+            "motion": "none",
             "effect": "none"
           },
           {
@@ -88,7 +77,7 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 0.9,
+            "scale": 1.12,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -96,7 +85,1148 @@
         ]
       },
       {
-        "text": "こおりメモ",
+        "text": "こおりを光らせて、出ぱつ。\nその時、かべに……。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "yukipon",
+            "side": "left",
+            "x": 178,
+            "y": 471,
+            "scale": 0.43,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukigran",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "slide",
+            "effect": "glow"
+          }
+        ]
+      },
+      {
+        "text": "[bold]トゲトゲの大きなかげ！[bold]",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 21,
+                  "y": 294
+                },
+                {
+                  "x": 26,
+                  "y": 264
+                },
+                {
+                  "x": 38,
+                  "y": 239
+                },
+                {
+                  "x": 57,
+                  "y": 222
+                },
+                {
+                  "x": 65,
+                  "y": 201
+                },
+                {
+                  "x": 78,
+                  "y": 223
+                },
+                {
+                  "x": 87,
+                  "y": 185
+                },
+                {
+                  "x": 104,
+                  "y": 215
+                },
+                {
+                  "x": 117,
+                  "y": 152
+                },
+                {
+                  "x": 136,
+                  "y": 200
+                },
+                {
+                  "x": 151,
+                  "y": 163
+                },
+                {
+                  "x": 161,
+                  "y": 208
+                },
+                {
+                  "x": 186,
+                  "y": 184
+                },
+                {
+                  "x": 181,
+                  "y": 222
+                },
+                {
+                  "x": 207,
+                  "y": 201
+                },
+                {
+                  "x": 197,
+                  "y": 242
+                },
+                {
+                  "x": 220,
+                  "y": 228
+                },
+                {
+                  "x": 207,
+                  "y": 267
+                },
+                {
+                  "x": 214,
+                  "y": 294
+                },
+                {
+                  "x": 206,
+                  "y": 319
+                },
+                {
+                  "x": 187,
+                  "y": 340
+                },
+                {
+                  "x": 159,
+                  "y": 353
+                },
+                {
+                  "x": 124,
+                  "y": 357
+                },
+                {
+                  "x": 90,
+                  "y": 350
+                },
+                {
+                  "x": 56,
+                  "y": 336
+                },
+                {
+                  "x": 34,
+                  "y": 317
+                }
+              ],
+              "closed": true,
+              "fillColor": "#33465a",
+              "strokeColor": "#33465a",
+              "strokeWidth": 2,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukipon",
+            "side": "left",
+            "x": 178,
+            "y": 471,
+            "scale": 0.43,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukigran",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "doon"
+      },
+      {
+        "text": "ぽ、ぽんっ！\n（かべに、大きいのが！）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "yukipon"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 21,
+                  "y": 294
+                },
+                {
+                  "x": 26,
+                  "y": 264
+                },
+                {
+                  "x": 38,
+                  "y": 239
+                },
+                {
+                  "x": 57,
+                  "y": 222
+                },
+                {
+                  "x": 65,
+                  "y": 201
+                },
+                {
+                  "x": 78,
+                  "y": 223
+                },
+                {
+                  "x": 87,
+                  "y": 185
+                },
+                {
+                  "x": 104,
+                  "y": 215
+                },
+                {
+                  "x": 117,
+                  "y": 152
+                },
+                {
+                  "x": 136,
+                  "y": 200
+                },
+                {
+                  "x": 151,
+                  "y": 163
+                },
+                {
+                  "x": 161,
+                  "y": 208
+                },
+                {
+                  "x": 186,
+                  "y": 184
+                },
+                {
+                  "x": 181,
+                  "y": 222
+                },
+                {
+                  "x": 207,
+                  "y": 201
+                },
+                {
+                  "x": 197,
+                  "y": 242
+                },
+                {
+                  "x": 220,
+                  "y": 228
+                },
+                {
+                  "x": 207,
+                  "y": 267
+                },
+                {
+                  "x": 214,
+                  "y": 294
+                },
+                {
+                  "x": 206,
+                  "y": 319
+                },
+                {
+                  "x": 187,
+                  "y": 340
+                },
+                {
+                  "x": 159,
+                  "y": 353
+                },
+                {
+                  "x": 124,
+                  "y": 357
+                },
+                {
+                  "x": 90,
+                  "y": 350
+                },
+                {
+                  "x": 56,
+                  "y": 336
+                },
+                {
+                  "x": 34,
+                  "y": 317
+                }
+              ],
+              "closed": true,
+              "fillColor": "#33465a",
+              "strokeColor": "#33465a",
+              "strokeWidth": 2,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukipon",
+            "side": "left",
+            "x": 178,
+            "y": 471,
+            "scale": 0.43,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukigran",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "stunned"
+      },
+      {
+        "text": "ユキポンは、ユキグランの\nうしろへ、ささっ。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 21,
+                  "y": 294
+                },
+                {
+                  "x": 26,
+                  "y": 264
+                },
+                {
+                  "x": 38,
+                  "y": 239
+                },
+                {
+                  "x": 57,
+                  "y": 222
+                },
+                {
+                  "x": 65,
+                  "y": 201
+                },
+                {
+                  "x": 78,
+                  "y": 223
+                },
+                {
+                  "x": 87,
+                  "y": 185
+                },
+                {
+                  "x": 104,
+                  "y": 215
+                },
+                {
+                  "x": 117,
+                  "y": 152
+                },
+                {
+                  "x": 136,
+                  "y": 200
+                },
+                {
+                  "x": 151,
+                  "y": 163
+                },
+                {
+                  "x": 161,
+                  "y": 208
+                },
+                {
+                  "x": 186,
+                  "y": 184
+                },
+                {
+                  "x": 181,
+                  "y": 222
+                },
+                {
+                  "x": 207,
+                  "y": 201
+                },
+                {
+                  "x": 197,
+                  "y": 242
+                },
+                {
+                  "x": 220,
+                  "y": 228
+                },
+                {
+                  "x": 207,
+                  "y": 267
+                },
+                {
+                  "x": 214,
+                  "y": 294
+                },
+                {
+                  "x": 206,
+                  "y": 319
+                },
+                {
+                  "x": 187,
+                  "y": 340
+                },
+                {
+                  "x": 159,
+                  "y": 353
+                },
+                {
+                  "x": 124,
+                  "y": 357
+                },
+                {
+                  "x": 90,
+                  "y": 350
+                },
+                {
+                  "x": 56,
+                  "y": 336
+                },
+                {
+                  "x": 34,
+                  "y": 317
+                }
+              ],
+              "closed": true,
+              "fillColor": "#33465a",
+              "strokeColor": "#33465a",
+              "strokeWidth": 2,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukipon",
+            "side": "left",
+            "x": 320,
+            "y": 471,
+            "scale": 0.43,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": -142,
+              "startY": 0,
+              "speed": 200
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukigran",
+            "side": "right",
+            "x": 266,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "fast-dash"
+      },
+      {
+        "text": "……と思ったら。\nユキグランも、ささっ！",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 21,
+                  "y": 294
+                },
+                {
+                  "x": 26,
+                  "y": 264
+                },
+                {
+                  "x": 38,
+                  "y": 239
+                },
+                {
+                  "x": 57,
+                  "y": 222
+                },
+                {
+                  "x": 65,
+                  "y": 201
+                },
+                {
+                  "x": 78,
+                  "y": 223
+                },
+                {
+                  "x": 87,
+                  "y": 185
+                },
+                {
+                  "x": 104,
+                  "y": 215
+                },
+                {
+                  "x": 117,
+                  "y": 152
+                },
+                {
+                  "x": 136,
+                  "y": 200
+                },
+                {
+                  "x": 151,
+                  "y": 163
+                },
+                {
+                  "x": 161,
+                  "y": 208
+                },
+                {
+                  "x": 186,
+                  "y": 184
+                },
+                {
+                  "x": 181,
+                  "y": 222
+                },
+                {
+                  "x": 207,
+                  "y": 201
+                },
+                {
+                  "x": 197,
+                  "y": 242
+                },
+                {
+                  "x": 220,
+                  "y": 228
+                },
+                {
+                  "x": 207,
+                  "y": 267
+                },
+                {
+                  "x": 214,
+                  "y": 294
+                },
+                {
+                  "x": 206,
+                  "y": 319
+                },
+                {
+                  "x": 187,
+                  "y": 340
+                },
+                {
+                  "x": 159,
+                  "y": 353
+                },
+                {
+                  "x": 124,
+                  "y": 357
+                },
+                {
+                  "x": 90,
+                  "y": 350
+                },
+                {
+                  "x": 56,
+                  "y": 336
+                },
+                {
+                  "x": 34,
+                  "y": 317
+                }
+              ],
+              "closed": true,
+              "fillColor": "#33465a",
+              "strokeColor": "#33465a",
+              "strokeWidth": 2,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukigran",
+            "side": "right",
+            "x": 254,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": -48,
+              "startY": 0,
+              "speed": 180
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukipon",
+            "side": "left",
+            "x": 208,
+            "y": 471,
+            "scale": 0.43,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "fast-dash"
+      },
+      {
+        "text": "小さい子の後ろに\nかくれようとしてる！？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 21,
+                  "y": 294
+                },
+                {
+                  "x": 26,
+                  "y": 264
+                },
+                {
+                  "x": 38,
+                  "y": 239
+                },
+                {
+                  "x": 57,
+                  "y": 222
+                },
+                {
+                  "x": 65,
+                  "y": 201
+                },
+                {
+                  "x": 78,
+                  "y": 223
+                },
+                {
+                  "x": 87,
+                  "y": 185
+                },
+                {
+                  "x": 104,
+                  "y": 215
+                },
+                {
+                  "x": 117,
+                  "y": 152
+                },
+                {
+                  "x": 136,
+                  "y": 200
+                },
+                {
+                  "x": 151,
+                  "y": 163
+                },
+                {
+                  "x": 161,
+                  "y": 208
+                },
+                {
+                  "x": 186,
+                  "y": 184
+                },
+                {
+                  "x": 181,
+                  "y": 222
+                },
+                {
+                  "x": 207,
+                  "y": 201
+                },
+                {
+                  "x": 197,
+                  "y": 242
+                },
+                {
+                  "x": 220,
+                  "y": 228
+                },
+                {
+                  "x": 207,
+                  "y": 267
+                },
+                {
+                  "x": 214,
+                  "y": 294
+                },
+                {
+                  "x": 206,
+                  "y": 319
+                },
+                {
+                  "x": 187,
+                  "y": 340
+                },
+                {
+                  "x": 159,
+                  "y": 353
+                },
+                {
+                  "x": 124,
+                  "y": 357
+                },
+                {
+                  "x": 90,
+                  "y": 350
+                },
+                {
+                  "x": 56,
+                  "y": 336
+                },
+                {
+                  "x": 34,
+                  "y": 317
+                }
+              ],
+              "closed": true,
+              "fillColor": "#33465a",
+              "strokeColor": "#33465a",
+              "strokeWidth": 2,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 81,
+            "y": 430,
+            "scale": 0.64,
+            "flipX": true,
+            "motion": "twitch",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukigran",
+            "side": "right",
+            "x": 276,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukipon",
+            "side": "left",
+            "x": 220,
+            "y": 471,
+            "scale": 0.43,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "wadaiko-kakatsu"
+      },
+      {
+        "text": "だいじょうぶ！\nあれは、きみのかげだよ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 21,
+                  "y": 294
+                },
+                {
+                  "x": 26,
+                  "y": 264
+                },
+                {
+                  "x": 38,
+                  "y": 239
+                },
+                {
+                  "x": 57,
+                  "y": 222
+                },
+                {
+                  "x": 65,
+                  "y": 201
+                },
+                {
+                  "x": 78,
+                  "y": 223
+                },
+                {
+                  "x": 87,
+                  "y": 185
+                },
+                {
+                  "x": 104,
+                  "y": 215
+                },
+                {
+                  "x": 117,
+                  "y": 152
+                },
+                {
+                  "x": 136,
+                  "y": 200
+                },
+                {
+                  "x": 151,
+                  "y": 163
+                },
+                {
+                  "x": 161,
+                  "y": 208
+                },
+                {
+                  "x": 186,
+                  "y": 184
+                },
+                {
+                  "x": 181,
+                  "y": 222
+                },
+                {
+                  "x": 207,
+                  "y": 201
+                },
+                {
+                  "x": 197,
+                  "y": 242
+                },
+                {
+                  "x": 220,
+                  "y": 228
+                },
+                {
+                  "x": 207,
+                  "y": 267
+                },
+                {
+                  "x": 214,
+                  "y": 294
+                },
+                {
+                  "x": 206,
+                  "y": 319
+                },
+                {
+                  "x": 187,
+                  "y": 340
+                },
+                {
+                  "x": 159,
+                  "y": 353
+                },
+                {
+                  "x": 124,
+                  "y": 357
+                },
+                {
+                  "x": 90,
+                  "y": 350
+                },
+                {
+                  "x": 56,
+                  "y": 336
+                },
+                {
+                  "x": 34,
+                  "y": 317
+                }
+              ],
+              "closed": true,
+              "fillColor": "#33465a",
+              "strokeColor": "#33465a",
+              "strokeWidth": 2,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 81,
+            "y": 430,
+            "scale": 0.64,
+            "flipX": true,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukigran",
+            "side": "right",
+            "x": 276,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukipon",
+            "side": "left",
+            "x": 220,
+            "y": 471,
+            "scale": 0.43,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "かげのトゲトゲも\nせなかのこおりと、同じ形。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "shape",
+            "side": "right",
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none",
+            "shape": {
+              "points": [
+                {
+                  "x": 21,
+                  "y": 294
+                },
+                {
+                  "x": 26,
+                  "y": 264
+                },
+                {
+                  "x": 38,
+                  "y": 239
+                },
+                {
+                  "x": 57,
+                  "y": 222
+                },
+                {
+                  "x": 65,
+                  "y": 201
+                },
+                {
+                  "x": 78,
+                  "y": 223
+                },
+                {
+                  "x": 87,
+                  "y": 185
+                },
+                {
+                  "x": 104,
+                  "y": 215
+                },
+                {
+                  "x": 117,
+                  "y": 152
+                },
+                {
+                  "x": 136,
+                  "y": 200
+                },
+                {
+                  "x": 151,
+                  "y": 163
+                },
+                {
+                  "x": 161,
+                  "y": 208
+                },
+                {
+                  "x": 186,
+                  "y": 184
+                },
+                {
+                  "x": 181,
+                  "y": 222
+                },
+                {
+                  "x": 207,
+                  "y": 201
+                },
+                {
+                  "x": 197,
+                  "y": 242
+                },
+                {
+                  "x": 220,
+                  "y": 228
+                },
+                {
+                  "x": 207,
+                  "y": 267
+                },
+                {
+                  "x": 214,
+                  "y": 294
+                },
+                {
+                  "x": 206,
+                  "y": 319
+                },
+                {
+                  "x": 187,
+                  "y": 340
+                },
+                {
+                  "x": 159,
+                  "y": 353
+                },
+                {
+                  "x": 124,
+                  "y": 357
+                },
+                {
+                  "x": 90,
+                  "y": 350
+                },
+                {
+                  "x": 56,
+                  "y": 336
+                },
+                {
+                  "x": 34,
+                  "y": 317
+                }
+              ],
+              "closed": true,
+              "fillColor": "#33465a",
+              "strokeColor": "#33465a",
+              "strokeWidth": 2,
+              "labels": []
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukipon",
+            "side": "left",
+            "x": 178,
+            "y": 471,
+            "scale": 0.43,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukigran",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "やっと、いつものにこにこ顔。\n三人は、明るい道を帰った。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,86 +1235,22 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "yukigran",
-            "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.792,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "こおりメモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "大きなこおり",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "どうくつを光らす",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "text": "出口まで\n青い光がつづいたよ",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
+            "x": 86,
             "y": 430,
-            "scale": 1,
+            "scale": 0.66,
+            "flipX": true,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukipon",
+            "side": "left",
+            "x": 178,
+            "y": 471,
+            "scale": 0.43,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
@@ -193,14 +1259,56 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 0.9,
+            "scale": 1.12,
             "flipX": false,
             "motion": "sway",
             "effect": "glow"
           }
-        ]
+        ],
+        "soundEffectId": "gauge-heal-1"
+      },
+      {
+        "text": "帰りは、ユキポンが先頭。\n明かりがあんないされてる！",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "yukigran",
+            "side": "left",
+            "x": 144,
+            "y": 430,
+            "scale": 1.2,
+            "flipX": true,
+            "motion": "move",
+            "effect": "glow",
+            "motionMove": {
+              "startX": -40,
+              "startY": 0,
+              "speed": 65
+            }
+          },
+          {
+            "kind": "actor",
+            "actorId": "yukipon",
+            "side": "right",
+            "x": 296,
+            "y": 465,
+            "scale": 0.5,
+            "flipX": false,
+            "motion": "move",
+            "effect": "none",
+            "motionMove": {
+              "startX": -40,
+              "startY": 0,
+              "speed": 65
+            }
+          }
+        ],
+        "soundEffectId": "chan-chan-3"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789951487535
   }
 }

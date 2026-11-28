@@ -2,21 +2,22 @@
   "version": 1,
   "story": {
     "id": "story-dex-kororin",
-    "name": "コロリンのさかあそび",
+    "name": "ころがるおふとん",
     "pages": [
       {
-        "text": "さかの上で\n丸い体がそわそわ",
+        "text": "あ、草の玉。\n頭にクローバーが生えてる！",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 94,
             "y": 430,
-            "scale": 1,
+            "scale": 0.88,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -25,9 +26,9 @@
             "kind": "actor",
             "actorId": "kororin",
             "side": "right",
-            "x": 286,
+            "x": 282,
             "y": 430,
-            "scale": 1,
+            "scale": 1.05,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -35,18 +36,19 @@
         ]
       },
       {
-        "text": "コロリンは\n「いくよー」みたいに\nころがった",
+        "text": "コロ。\n（ねるじゅんび中です）",
         "speaker": {
-          "kind": "right"
+          "kind": "actor",
+          "actorId": "kororin"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 94,
             "y": 430,
-            "scale": 1,
+            "scale": 0.88,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -55,48 +57,18 @@
             "kind": "actor",
             "actorId": "kororin",
             "side": "right",
-            "x": 286,
+            "x": 282,
             "y": 430,
-            "scale": 1,
+            "scale": 1.05,
             "flipX": false,
             "motion": "bounce",
             "effect": "none"
           }
         ],
-        "soundEffectId": "roll-close"
+        "soundEffectId": "puyon"
       },
       {
-        "text": "イマシルは\n数を数えて\nゴールでまった",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "bounce",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "kororin",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "さかメモ",
+        "text": "コロリンの毛には、\nかわいた草がよくくっつく。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,102 +77,340 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "kororin",
-            "side": "right",
-            "x": 310,
-            "y": 444,
+            "x": 94,
+            "y": 430,
             "scale": 0.88,
             "flipX": false,
             "motion": "none",
             "effect": "none"
           },
           {
-            "kind": "textBox",
+            "kind": "actor",
+            "actorId": "kororin",
             "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
+            "x": 282,
+            "y": 430,
+            "scale": 1.05,
             "flipX": false,
             "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "さかメモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "丸い体",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "さかがすき",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
+            "effect": "none"
           }
         ]
       },
       {
-        "text": "十かぞえる前に\nコロリンは下についた",
+        "text": "ころがって草をあつめると、\nふかふかのおふとんに\nなるんだ。",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 104,
+            "x": 94,
             "y": 430,
-            "scale": 1,
+            "scale": 0.88,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
             "kind": "actor",
             "actorId": "kororin",
             "side": "right",
-            "x": 286,
+            "x": 282,
             "y": 430,
-            "scale": 1,
+            "scale": 1.05,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ころころ、ころころ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "kororin"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kororin",
+            "side": "right",
+            "x": 265,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "spin",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-move"
+      },
+      {
+        "text": "もう十分ふかふかだよ？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kororin",
+            "side": "right",
+            "x": 265,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "コロ！\n（まだ、足の分！）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "kororin"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 94,
+            "y": 430,
+            "scale": 0.88,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kororin",
+            "side": "right",
+            "x": 265,
+            "y": 430,
+            "scale": 1.12,
             "flipX": false,
             "motion": "bounce",
             "effect": "none"
           }
         ]
+      },
+      {
+        "text": "もう一ころがり。\n頭の先まで、もっこもこ。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 77,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kororin",
+            "side": "right",
+            "x": 254,
+            "y": 430,
+            "scale": 1.4,
+            "flipX": false,
+            "motion": "spinPulse",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "puyon"
+      },
+      {
+        "text": "おやすみ……あれ？\n家の前で止まっちゃった。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 77,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kororin",
+            "side": "right",
+            "x": 254,
+            "y": 430,
+            "scale": 1.4,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "コロ……。\n（入り口より大きいです）",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "kororin"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 77,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kororin",
+            "side": "right",
+            "x": 254,
+            "y": 430,
+            "scale": 1.4,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "stunned"
+      },
+      {
+        "text": "おふとんを作ったら、\n家に入れなくなったの！？",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 77,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "twitch",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kororin",
+            "side": "right",
+            "x": 254,
+            "y": 430,
+            "scale": 1.4,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "コロリンは、その場で\nころんとねむった。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 77,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kororin",
+            "side": "right",
+            "x": 254,
+            "y": 456,
+            "scale": 1.4,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-sit"
+      },
+      {
+        "text": "……もう体中おふとんだもんね。\n家、いらなかったね。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 77,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "kororin",
+            "side": "right",
+            "x": 254,
+            "y": 456,
+            "scale": 1.4,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-2"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789951316256
   }
 }

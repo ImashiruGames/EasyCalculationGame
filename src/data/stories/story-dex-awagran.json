@@ -2,12 +2,13 @@
   "version": 1,
   "story": {
     "id": "story-dex-awagran",
-    "name": "アワグランのあわベル",
+    "name": "ごはんのベル",
     "pages": [
       {
-        "text": "大きなあわが\nぽんと音を出した",
+        "text": "頭のひだが、\n花みたいにひらいてるね。",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "imashiru"
         },
         "placements": [
           {
@@ -16,7 +17,7 @@
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -27,48 +28,18 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 0.9,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          }
-        ]
-      },
-      {
-        "text": "アワグランは\nバブルカーブで\nなかまをよんだ",
-        "speaker": {
-          "kind": "right"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
-            "x": 104,
-            "y": 430,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "awagran",
-            "side": "right",
-            "x": 286,
-            "y": 430,
-            "scale": 0.9,
+            "scale": 1.12,
             "flipX": false,
             "motion": "sway",
-            "effect": "glow"
+            "effect": "none"
           }
-        ],
-        "soundEffectId": "chan-chan-1"
+        ]
       },
       {
-        "text": "イマシルは\n「水のベルだね」って\n耳をすました",
+        "text": "音を遠くへとどける\nわたしのベルだよ。",
         "speaker": {
-          "kind": "left"
+          "kind": "actor",
+          "actorId": "awagran"
         },
         "placements": [
           {
@@ -77,9 +48,9 @@
             "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "bounce",
+            "motion": "none",
             "effect": "none"
           },
           {
@@ -88,7 +59,7 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 0.9,
+            "scale": 1.12,
             "flipX": false,
             "motion": "none",
             "effect": "none"
@@ -96,7 +67,7 @@
         ]
       },
       {
-        "text": "あわ音メモ",
+        "text": "アワグランは、大きな\nあわを体の中で回した。",
         "speaker": {
           "kind": "narration"
         },
@@ -105,86 +76,11 @@
             "kind": "actor",
             "actorId": "imashiru",
             "side": "left",
-            "x": 82,
-            "y": 444,
-            "scale": 0.9,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "actor",
-            "actorId": "awagran",
-            "side": "right",
-            "x": 310,
-            "y": 444,
-            "scale": 0.792,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none"
-          },
-          {
-            "kind": "textBox",
-            "side": "right",
-            "x": 195,
-            "y": 242,
-            "scale": 1,
-            "flipX": false,
-            "motion": "none",
-            "effect": "none",
-            "textBox": {
-              "width": 224,
-              "height": 126,
-              "fillColor": "#ffffff",
-              "strokeColor": "#47647d",
-              "lines": [
-                {
-                  "text": "あわ音メモ",
-                  "x": 0,
-                  "y": 0,
-                  "fontSize": 19,
-                  "bold": true,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "大きなあわ",
-                  "x": 0,
-                  "y": 40,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                },
-                {
-                  "text": "なかまをよぶ",
-                  "x": 0,
-                  "y": 70,
-                  "fontSize": 18,
-                  "bold": false,
-                  "color": "#263143",
-                  "align": "center"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "text": "あわの音に\n水べがにぎやかになった",
-        "speaker": {
-          "kind": "left"
-        },
-        "placements": [
-          {
-            "kind": "actor",
-            "actorId": "imashiru",
-            "side": "left",
             "x": 104,
             "y": 430,
-            "scale": 1,
+            "scale": 0.8,
             "flipX": false,
-            "motion": "sway",
+            "motion": "none",
             "effect": "none"
           },
           {
@@ -193,14 +89,417 @@
             "side": "right",
             "x": 286,
             "y": 430,
-            "scale": 0.9,
+            "scale": 1.12,
             "flipX": false,
-            "motion": "sway",
+            "motion": "pulse",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "puyon"
+      },
+      {
+        "text": "ぽおーん！\nみんな、お昼だよ。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "awagran"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awagran",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "pulse",
             "effect": "glow"
           }
+        ],
+        "soundEffectId": "wadaiko-don"
+      },
+      {
+        "text": "小さなアワポンが\nぽよぽよ、やって来た。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 66,
+            "y": 430,
+            "scale": 0.5,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awagran",
+            "side": "right",
+            "x": 320.68,
+            "y": 430,
+            "scale": 0.84,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awapon",
+            "side": "right",
+            "x": 195,
+            "y": 282,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-move"
+      },
+      {
+        "text": "ごはんの音は\nよく聞こえるんだね。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 66,
+            "y": 430,
+            "scale": 0.5,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awagran",
+            "side": "right",
+            "x": 320.68,
+            "y": 430,
+            "scale": 0.84,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awapon",
+            "side": "right",
+            "x": 195,
+            "y": 282,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
         ]
+      },
+      {
+        "text": "では、食べる前に\nおそうじの音も。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "awagran"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 66,
+            "y": 430,
+            "scale": 0.5,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awagran",
+            "side": "right",
+            "x": 320.68,
+            "y": 430,
+            "scale": 0.84,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awapon",
+            "side": "right",
+            "x": 195,
+            "y": 282,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ]
+      },
+      {
+        "text": "ぽ、ぽ、ぽおーん。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 66,
+            "y": 430,
+            "scale": 0.5,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awagran",
+            "side": "right",
+            "x": 320.68,
+            "y": 430,
+            "scale": 0.84,
+            "flipX": false,
+            "motion": "pulse",
+            "effect": "glow"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awapon",
+            "side": "right",
+            "x": 195,
+            "y": 282,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "wadaiko-dodon"
+      },
+      {
+        "text": "アワポンは、すうすう。\nさっきまで元気だったのに。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 66,
+            "y": 430,
+            "scale": 0.5,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awagran",
+            "side": "right",
+            "x": 320.68,
+            "y": 430,
+            "scale": 0.84,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awapon",
+            "side": "right",
+            "x": 195,
+            "y": 300,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "cute-sit"
+      },
+      {
+        "text": "聞こえないふりが\nとっても上手だね……。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 66,
+            "y": 430,
+            "scale": 0.5,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awagran",
+            "side": "right",
+            "x": 320.68,
+            "y": 430,
+            "scale": 0.84,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awapon",
+            "side": "right",
+            "x": 195,
+            "y": 300,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "sway",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "stunned"
+      },
+      {
+        "text": "おそうじができたら、\nおかわりの音も鳴らそう。",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "awagran"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 104,
+            "y": 430,
+            "scale": 0.8,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awagran",
+            "side": "right",
+            "x": 286,
+            "y": 430,
+            "scale": 1.12,
+            "flipX": false,
+            "motion": "pulse",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "piko"
+      },
+      {
+        "text": "アワポンは、ぱっちり！\nおさらまで、ぴかぴかに。",
+        "speaker": {
+          "kind": "narration"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 66,
+            "y": 430,
+            "scale": 0.5,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awagran",
+            "side": "right",
+            "x": 320.68,
+            "y": 430,
+            "scale": 0.84,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awapon",
+            "side": "right",
+            "x": 195,
+            "y": 282,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "level-up"
+      },
+      {
+        "text": "おそうじも、\nごはんのうちにしたんだ！",
+        "speaker": {
+          "kind": "actor",
+          "actorId": "imashiru"
+        },
+        "placements": [
+          {
+            "kind": "actor",
+            "actorId": "imashiru",
+            "side": "left",
+            "x": 66,
+            "y": 430,
+            "scale": 0.5,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awagran",
+            "side": "right",
+            "x": 320.68,
+            "y": 430,
+            "scale": 0.84,
+            "flipX": false,
+            "motion": "none",
+            "effect": "none"
+          },
+          {
+            "kind": "actor",
+            "actorId": "awapon",
+            "side": "right",
+            "x": 195,
+            "y": 282,
+            "scale": 0.62,
+            "flipX": false,
+            "motion": "bounce",
+            "effect": "none"
+          }
+        ],
+        "soundEffectId": "chan-chan-1"
       }
     ],
-    "updatedAt": 1780538400000
+    "updatedAt": 1789969801142
   }
 }
