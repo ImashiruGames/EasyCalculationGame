@@ -97,7 +97,8 @@ tmpに作成した一時ファイルは、基本的に確認が終わった後�
 
 - 九九のじゅんばんへんは stages.csv の g2-kakezan- で始まり -ordered で終わる9ステージです。
   CaptureGameScene.ts で ×1から×9まで、正解するたびに進みます。9問で1回クリアし、5回クリアすると同じだんの通常ステージが開きます。
-  回数は stage_unlock_conditions.csv の count 列で変更できます。
+  じゅんばんへんは全て最初から開き、学校で学ぶだんを自由に選べます。だん同士のクリア条件は付けないでください。
+  同じだんの通常ステージを開く回数は stage_unlock_conditions.csv の count 列で変更できます。
 
 - GitHub Pages は main ブランチの docs フォルダを公開します。ソースのpushだけではアプリは更新されません。
   公開時は npm run build-nolog で生成した dist の内容を docs にコピーしてから、docs もコミット・pushしてください。既存の制作メモは削除しないでください。
