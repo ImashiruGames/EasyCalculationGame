@@ -12,7 +12,8 @@ const TRANSFER_PAYLOAD_VERSION_WITHOUT_SPEED_STARS = 2;
 const LEGACY_TRANSFER_PAYLOAD_VERSION_WITH_SPEED_AVERAGES = 3;
 const LEGACY_TRANSFER_PAYLOAD_VERSION_WITH_CAPTURE_COUNTS = 4;
 const LEGACY_TRANSFER_PAYLOAD_VERSION_WITH_CAPTURE_FLAGS = 5;
-const TRANSFER_PAYLOAD_VERSION = 6;
+const LEGACY_TRANSFER_PAYLOAD_VERSION_WITH_STORIES = 6;
+const TRANSFER_PAYLOAD_VERSION = 7;
 
 const monsterIds = monsters.map((monster) => monster.id);
 const fragmentKeys = Array.from(new Set(monsters.map((monster) => monster.evolutionFamilyId)));
@@ -32,6 +33,7 @@ interface IndexedCountEntry {
 }
 
 interface TransferPayload {
+  coins?: number;
   captures: Record<string, number>;
   fragments: Record<string, number>;
   stageCaptures: Record<string, number>;
@@ -501,6 +503,7 @@ function encodePayload(state: AppSaveState): Uint8Array {
   writeTitleBackgroundIds(writer, state.ownedTitleBackgroundIds);
   writeSelectedTitleBackgroundId(writer, state.selectedTitleBackgroundId);
   writeMonsterIdList(writer, state.unlockedDexStoryMonsterIds);
+  writer.writeVarint(state.coins);
   return writer.toUint8Array();
 }
 
@@ -511,6 +514,7 @@ function decodePayload(bytes: Uint8Array): TransferPayload | null {
   if (
     version === null
     || (version !== TRANSFER_PAYLOAD_VERSION
+      && version !== LEGACY_TRANSFER_PAYLOAD_VERSION_WITH_STORIES
       && version !== LEGACY_TRANSFER_PAYLOAD_VERSION_WITH_CAPTURE_FLAGS
       && version !== LEGACY_TRANSFER_PAYLOAD_VERSION_WITH_CAPTURE_COUNTS
       && version !== LEGACY_TRANSFER_PAYLOAD_VERSION_WITH_SPEED_AVERAGES
@@ -538,9 +542,11 @@ function decodePayload(bytes: Uint8Array): TransferPayload | null {
     : rawSpeedRecord;
   const ownedTitleBackgroundIds = readTitleBackgroundIds(reader);
   const selectedTitleBackgroundId = readSelectedTitleBackgroundId(reader);
-  const unlockedDexStoryMonsterIds = version >= TRANSFER_PAYLOAD_VERSION
+  const unlockedDexStoryMonsterIds = version >= LEGACY_TRANSFER_PAYLOAD_VERSION_WITH_STORIES
     ? readMonsterIdList(reader)
     : [];
+  // Older codes have no coin balance and keep the destination balance.
+  const coins = version >= TRANSFER_PAYLOAD_VERSION ? reader.readVarint() : undefined;
   if (
     captures === null
     || fragments === null
@@ -549,12 +555,14 @@ function decodePayload(bytes: Uint8Array): TransferPayload | null {
     || ownedTitleBackgroundIds === null
     || selectedTitleBackgroundId === null
     || unlockedDexStoryMonsterIds === null
+    || coins === null
     || !reader.isDone
   ) {
     return null;
   }
 
   return {
+    coins,
     captures,
     fragments,
     stageCaptures,
@@ -700,6 +708,7 @@ export function applyTransferCodeToSaveState(currentState: AppSaveState, code: s
   const capturedMonsterIds = getCapturedMonsterIds(transferState.captures);
   const state = normalizeSaveState({
     ...currentState,
+    coins: decoded.payload.coins ?? currentState.coins,
     captures: transferState.captures,
     fragments: transferState.fragments,
     stageCaptures: transferState.stageCaptures,

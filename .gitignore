@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Keep personal recovery codes and save data local.
+/docs/recovery-2026-12-12/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

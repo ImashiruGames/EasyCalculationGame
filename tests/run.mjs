@@ -2805,7 +2805,7 @@ test('transfer code imports captures backgrounds and stage progress', () => {
   const result = importTransferCode(codeWithReaderSpaces);
   assert.equal(result.status, 'ok');
   const state = loadSaveState();
-  assert.equal(state.coins, 12);
+  assert.equal(state.coins, 777);
   assert.deepEqual(state.captures, {
     picoleaf: 1,
     haneppu: 1,
@@ -2826,7 +2826,7 @@ test('transfer code imports captures backgrounds and stage progress', () => {
 
   const badCode = `${code.slice(0, -1)}${code.endsWith('A') ? 'B' : 'A'}`;
   assert.equal(importTransferCode(badCode).status, 'badChecksum');
-  assert.equal(loadSaveState().coins, 12);
+  assert.equal(loadSaveState().coins, 777);
 });
 
 test('encounter streak save tracks repeats and resets on a different monster', () => {

@@ -5,6 +5,10 @@ first-read
 
 主なフォルダ
 
+- docs/recovery-2026-12-12
+  2026年12月12日に指定された進行状況を再現する復旧QR（透過WebP）、引きつぎコード、元のセーブJSONと生成スクリプトを置く場所です。
+  個人用の復旧データのため、このフォルダはGitの公開対象に含めず、手元だけに残します。
+
 - 計算以外の画めんチェックは docs/screen-layout-preview.html です。
   画めんごとに気になる文字を見るメモは docs/non-calculation-layout-audit.md です。
 
